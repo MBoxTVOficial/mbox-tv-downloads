@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "date": "2026-11-28",
   "timezone": "America/Argentina/Buenos_Aires",
-  "updatedAt": "2026-11-28T13:43:58-03:00",
+  "updatedAt": "2026-11-28T19:01:35-03:00",
   "demo": false,
   "sportsDataMode": "DEGRADED",
   "sections": [
@@ -438,8 +438,8 @@
           "competition": "Ligue 1",
           "homeTeam": "Le Havre",
           "awayTeam": "Strasbourg",
-          "homeLogo": "https://ole.com.ar/collections/escudos/141.png",
-          "awayLogo": "https://ole.com.ar/collections/escudos/153.png",
+          "homeLogo": "",
+          "awayLogo": "",
           "startTime": "16:45",
           "status": "SCHEDULED"
         }
