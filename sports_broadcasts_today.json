@@ -1,22 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "timezone": "America/Argentina/Buenos_Aires",
   "broadcasts": [
     {
-      "fixtureId": 1203982510,
-      "channelGroups": [
-        "tnt_sports_premium"
-      ],
-      "confidence": "confirmed",
-      "source": "auto",
-      "broadcaster": [
-        "TNT Sports Premium"
-      ],
-      "evidenceCount": 1
-    },
-    {
-      "fixtureId": 1503757672,
+      "fixtureId": 1902368921,
       "channelGroups": [
         "espn_premium"
       ],
@@ -28,7 +16,19 @@
       "evidenceCount": 1
     },
     {
-      "fixtureId": 1662206531,
+      "fixtureId": 1107923071,
+      "channelGroups": [
+        "tnt_sports_premium"
+      ],
+      "confidence": "confirmed",
+      "source": "auto",
+      "broadcaster": [
+        "TNT Sports Premium"
+      ],
+      "evidenceCount": 1
+    },
+    {
+      "fixtureId": 1112130797,
       "channelGroups": [
         "espn"
       ],
@@ -41,7 +41,7 @@
       "evidenceCount": 2
     },
     {
-      "fixtureId": 1544327085,
+      "fixtureId": 1683632252,
       "channelGroups": [
         "dsports"
       ],
@@ -54,7 +54,7 @@
       "evidenceCount": 2
     },
     {
-      "fixtureId": 1931423337,
+      "fixtureId": 1472989215,
       "channelGroups": [
         "dsports"
       ],
@@ -67,7 +67,33 @@
       "evidenceCount": 2
     },
     {
-      "fixtureId": 1525325826,
+      "fixtureId": 1864335773,
+      "channelGroups": [
+        "espn"
+      ],
+      "confidence": "confirmed",
+      "source": "auto",
+      "broadcaster": [
+        "Disney+ Premium",
+        "ESPN Argentina"
+      ],
+      "evidenceCount": 2
+    },
+    {
+      "fixtureId": 1260682358,
+      "channelGroups": [
+        "dsports"
+      ],
+      "confidence": "confirmed",
+      "source": "auto",
+      "broadcaster": [
+        "DGO",
+        "DSports"
+      ],
+      "evidenceCount": 2
+    },
+    {
+      "fixtureId": 1616426635,
       "channelGroups": [
         "espn_2"
       ],
@@ -76,19 +102,6 @@
       "broadcaster": [
         "Disney+ Premium",
         "ESPN 2 Argentina"
-      ],
-      "evidenceCount": 2
-    },
-    {
-      "fixtureId": 1406226995,
-      "channelGroups": [
-        "espn"
-      ],
-      "confidence": "confirmed",
-      "source": "auto",
-      "broadcaster": [
-        "Disney+ Premium",
-        "ESPN Argentina"
       ],
       "evidenceCount": 2
     }
