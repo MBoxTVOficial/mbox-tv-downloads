@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "date": "2026-11-29",
   "timezone": "America/Argentina/Buenos_Aires",
-  "updatedAt": "2026-11-29T10:57:53-03:00",
+  "updatedAt": "2026-11-29T19:01:24-03:00",
   "demo": false,
   "sportsDataMode": "DEGRADED",
   "sections": [
@@ -335,8 +335,8 @@
           "competition": "Premier League",
           "homeTeam": "Brighton and Hove Albion",
           "awayTeam": "Newcastle United",
-          "homeLogo": "https://ole.com.ar/collections/escudos/36.png",
-          "awayLogo": "https://ole.com.ar/collections/escudos/4.png",
+          "homeLogo": "",
+          "awayLogo": "",
           "startTime": "11:05",
           "status": "SCHEDULED"
         },
@@ -408,8 +408,8 @@
           "competition": "Ligue 1",
           "homeTeam": "Hoffenheim",
           "awayTeam": "Augsburg",
-          "homeLogo": "https://ole.com.ar/collections/escudos/1902.png",
-          "awayLogo": "https://ole.com.ar/collections/escudos/1772.png",
+          "homeLogo": "",
+          "awayLogo": "",
           "startTime": "13:30",
           "status": "SCHEDULED"
         },
@@ -430,8 +430,8 @@
           "competition": "Ligue 1",
           "homeTeam": "Lyon",
           "awayTeam": "Monaco",
-          "homeLogo": "https://ole.com.ar/collections/escudos/143.png",
-          "awayLogo": "https://ole.com.ar/collections/escudos/146.png",
+          "homeLogo": "",
+          "awayLogo": "",
           "startTime": "16:45",
           "status": "SCHEDULED"
         }
