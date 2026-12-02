@@ -1,118 +1,13 @@
 {
   "schemaVersion": 1,
   "timezone": "America/Argentina/Buenos_Aires",
-  "generatedAt": "2026-12-01T04:30:55-03:00",
+  "generatedAt": "2026-12-02T03:33:18-03:00",
   "days": {
-    "2026-12-01": {
-      "schemaVersion": 1,
-      "date": "2026-12-01",
-      "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-01T04:30:55-03:00",
-      "demo": false,
-      "sportsDataMode": "DEGRADED",
-      "sections": [
-        {
-          "id": "south_america_qualifiers",
-          "title": "Eliminatorias Sudamericanas",
-          "priority": 1,
-          "events": []
-        },
-        {
-          "id": "south_america_national_teams",
-          "title": "Selecciones Sudamericanas",
-          "priority": 2,
-          "events": []
-        },
-        {
-          "id": "uefa_qualifiers",
-          "title": "Eliminatorias UEFA",
-          "priority": 3,
-          "events": []
-        },
-        {
-          "id": "uefa_nations",
-          "title": "UEFA Nations League",
-          "priority": 4,
-          "events": []
-        },
-        {
-          "id": "argentina",
-          "title": "Fútbol - Argentina",
-          "priority": 5,
-          "events": []
-        },
-        {
-          "id": "conmebol",
-          "title": "Copas CONMEBOL",
-          "priority": 6,
-          "events": []
-        },
-        {
-          "id": "champions",
-          "title": "Champions League",
-          "priority": 7,
-          "events": []
-        },
-        {
-          "id": "spain",
-          "title": "Liga de España",
-          "priority": 8,
-          "events": []
-        },
-        {
-          "id": "england",
-          "title": "Premier League",
-          "priority": 9,
-          "events": [
-            {
-              "id": "fixture-1441306626",
-              "sport": "football",
-              "competition": "Premier League",
-              "homeTeam": "Coventry City",
-              "awayTeam": "Ipswich Town",
-              "homeLogo": "https://static.futbolenlatv.com/img/32/20131008053036-coventry-city.webp",
-              "awayLogo": "https://static.futbolenlatv.com/img/32/20130824095319-ipswich-town.webp",
-              "startTime": "17:00",
-              "status": "SCHEDULED"
-            },
-            {
-              "id": "fixture-1504235796",
-              "sport": "football",
-              "competition": "Premier League",
-              "homeTeam": "Coventry",
-              "awayTeam": "Ipswich",
-              "homeLogo": "",
-              "awayLogo": "",
-              "startTime": "17:00",
-              "status": "SCHEDULED"
-            }
-          ]
-        },
-        {
-          "id": "france",
-          "title": "Liga de Francia",
-          "priority": 10,
-          "events": []
-        },
-        {
-          "id": "italy",
-          "title": "Serie A",
-          "priority": 11,
-          "events": []
-        },
-        {
-          "id": "international",
-          "title": "Fútbol - Internacional",
-          "priority": 12,
-          "events": []
-        }
-      ]
-    },
     "2026-12-02": {
       "schemaVersion": 1,
       "date": "2026-12-02",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-01T04:30:55-03:00",
+      "updatedAt": "2026-12-02T03:33:18-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
@@ -441,8 +336,8 @@
               "competition": "Premier League",
               "homeTeam": "Newcastle United",
               "awayTeam": "Manchester United",
-              "homeLogo": "https://statics-files.tycsports.com/escudos/570.png?v=6?v=2",
-              "awayLogo": "https://statics-files.tycsports.com/escudos/568.png?v=6?v=2",
+              "homeLogo": "https://ole.com.ar/collections/escudos/4.png",
+              "awayLogo": "https://ole.com.ar/collections/escudos/1.png",
               "startTime": "17:15",
               "status": "SCHEDULED"
             }
@@ -472,7 +367,7 @@
       "schemaVersion": 1,
       "date": "2026-12-03",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-01T04:30:55-03:00",
+      "updatedAt": "2026-12-02T03:33:18-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
@@ -576,6 +471,146 @@
           "title": "Serie A",
           "priority": 11,
           "events": []
+        },
+        {
+          "id": "international",
+          "title": "Fútbol - Internacional",
+          "priority": 12,
+          "events": []
+        }
+      ]
+    },
+    "2026-12-04": {
+      "schemaVersion": 1,
+      "date": "2026-12-04",
+      "timezone": "America/Argentina/Buenos_Aires",
+      "updatedAt": "2026-12-02T03:33:18-03:00",
+      "demo": false,
+      "sportsDataMode": "DEGRADED",
+      "sections": [
+        {
+          "id": "south_america_qualifiers",
+          "title": "Eliminatorias Sudamericanas",
+          "priority": 1,
+          "events": []
+        },
+        {
+          "id": "south_america_national_teams",
+          "title": "Selecciones Sudamericanas",
+          "priority": 2,
+          "events": []
+        },
+        {
+          "id": "uefa_qualifiers",
+          "title": "Eliminatorias UEFA",
+          "priority": 3,
+          "events": []
+        },
+        {
+          "id": "uefa_nations",
+          "title": "UEFA Nations League",
+          "priority": 4,
+          "events": []
+        },
+        {
+          "id": "argentina",
+          "title": "Fútbol - Argentina",
+          "priority": 5,
+          "events": []
+        },
+        {
+          "id": "conmebol",
+          "title": "Copas CONMEBOL",
+          "priority": 6,
+          "events": []
+        },
+        {
+          "id": "champions",
+          "title": "Champions League",
+          "priority": 7,
+          "events": []
+        },
+        {
+          "id": "spain",
+          "title": "Liga de España",
+          "priority": 8,
+          "events": [
+            {
+              "id": "fixture-1253222795",
+              "sport": "football",
+              "competition": "LaLiga",
+              "homeTeam": "Alavés",
+              "awayTeam": "Espanyol",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
+              "startTime": "17:00",
+              "status": "SCHEDULED"
+            }
+          ]
+        },
+        {
+          "id": "england",
+          "title": "Premier League",
+          "priority": 9,
+          "events": []
+        },
+        {
+          "id": "france",
+          "title": "Liga de Francia",
+          "priority": 10,
+          "events": [
+            {
+              "id": "fixture-1716255635",
+              "sport": "football",
+              "competition": "Ligue 1",
+              "homeTeam": "Toulouse",
+              "awayTeam": "PSG",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20190209103159-toulouse.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20131224050227-psg.webp",
+              "startTime": "16:45",
+              "status": "SCHEDULED",
+              "channels": [
+                {
+                  "name": "ARG: ESPN 2 HD",
+                  "streamId": 165652,
+                  "priority": 1,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN 2 HD",
+                    "ESPN 2 HD (ARG)"
+                  ]
+                },
+                {
+                  "name": "ESPN 2 HD (ARG)",
+                  "streamId": 169953,
+                  "priority": 2,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN 2 HD",
+                    "ESPN 2 HD (ARG)"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "italy",
+          "title": "Serie A",
+          "priority": 11,
+          "events": [
+            {
+              "id": "fixture-1616519544",
+              "sport": "football",
+              "competition": "Serie A",
+              "homeTeam": "Bologna",
+              "awayTeam": "AS Roma",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20121219035023_bologna.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20190415081153-roma.webp",
+              "startTime": "16:45",
+              "status": "SCHEDULED"
+            }
+          ]
         },
         {
           "id": "international",
