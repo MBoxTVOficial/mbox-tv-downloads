@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "timezone": "America/Argentina/Buenos_Aires",
-  "updatedAt": "2026-12-02T03:33:18-03:00",
+  "updatedAt": "2026-12-03T05:41:58-03:00",
   "demo": false,
   "sportsDataMode": "DEGRADED",
   "sections": [
@@ -36,58 +36,25 @@
       "priority": 5,
       "events": [
         {
-          "id": "fixture-1224901839",
+          "id": "fixture-1802577304",
           "sport": "football",
-          "competition": "Copa Argentina",
-          "homeTeam": "Boca Juniors",
-          "awayTeam": "Platense",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20121219051310_boca-juniors.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20140812073636-platense.webp",
-          "startTime": "20:00",
-          "status": "SCHEDULED",
-          "channels": [
-            {
-              "name": "ARG: TYC SPORTS HD",
-              "streamId": 165660,
-              "priority": 1,
-              "enabled": true,
-              "aliases": [
-                "ARG: TYC SPORTS HD",
-                "ARG: TYC SPORTS HD*"
-              ]
-            },
-            {
-              "name": "ARG: TYC SPORTS HD*",
-              "streamId": 165659,
-              "priority": 2,
-              "enabled": true,
-              "aliases": [
-                "ARG: TYC SPORTS HD",
-                "ARG: TYC SPORTS HD*"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "fixture-1195158014",
-          "sport": "football",
-          "competition": "Primera Nacional",
-          "homeTeam": "CA Colón",
-          "awayTeam": "Tristán Suárez",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20121219051345_colón-de-santa-fe.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20140815014026-tristan-suarez.webp",
-          "startTime": "20:00",
+          "competition": "Torneo Proyección",
+          "homeTeam": "Independiente Reserva",
+          "awayTeam": "Boca Juniors Reserva",
+          "homeLogo": "https://static.futbolenlatv.com/img/32/20121219051437_independiente.webp",
+          "awayLogo": "https://static.futbolenlatv.com/img/32/20121219051310_boca-juniors.webp",
+          "startTime": "18:30",
           "status": "SCHEDULED"
         },
         {
-          "id": "fixture-1959029093",
+          "id": "fixture-1188543856",
           "sport": "football",
-          "competition": "Primera Nacional",
-          "homeTeam": "Deportivo Madryn",
-          "awayTeam": "CA Atlanta",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20141115115835-deportivo-madryn.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20140812072403-ca-atlanta.webp",
-          "startTime": "20:00",
+          "competition": "Torneo Proyección",
+          "homeTeam": "Talleres Córdoba Reserva",
+          "awayTeam": "River Plate Reserva",
+          "homeLogo": "https://static.futbolenlatv.com/img/32/20160714102309-talleres-cordoba.webp",
+          "awayLogo": "https://static.futbolenlatv.com/img/32/20121219051705_river-plate.webp",
+          "startTime": "21:00",
           "status": "SCHEDULED"
         }
       ]
@@ -108,63 +75,7 @@
       "id": "spain",
       "title": "Liga de España",
       "priority": 8,
-      "events": [
-        {
-          "id": "fixture-1076627192",
-          "sport": "football",
-          "competition": "LaLiga",
-          "homeTeam": "Real Sociedad",
-          "awayTeam": "Real Madrid",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20121218093019_real-sociedad.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
-          "startTime": "15:00",
-          "status": "SCHEDULED",
-          "channels": [
-            {
-              "name": "ARG: ESPN HD",
-              "streamId": 165649,
-              "priority": 1,
-              "enabled": true,
-              "aliases": [
-                "ARG: ESPN HD",
-                "ESPN HD (ARG)"
-              ]
-            },
-            {
-              "name": "ESPN HD (ARG)",
-              "streamId": 169952,
-              "priority": 2,
-              "enabled": true,
-              "aliases": [
-                "ARG: ESPN HD",
-                "ESPN HD (ARG)"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "fixture-1648777612",
-          "sport": "football",
-          "competition": "LaLiga",
-          "homeTeam": "FC Barcelona",
-          "awayTeam": "At. Madrid",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
-          "startTime": "17:30",
-          "status": "SCHEDULED",
-          "channels": [
-            {
-              "name": "DSPORTS AR*",
-              "streamId": 169947,
-              "priority": 1,
-              "enabled": true,
-              "aliases": [
-                "DSPORTS AR*"
-              ]
-            }
-          ]
-        }
-      ]
+      "events": []
     },
     {
       "id": "england",
@@ -172,168 +83,14 @@
       "priority": 9,
       "events": [
         {
-          "id": "fixture-1655083163",
+          "id": "fixture-1847245258",
           "sport": "football",
           "competition": "Premier League",
-          "homeTeam": "Chelsea",
-          "awayTeam": "Crystal Palace",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20121218101333_chelsea.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20200619100938-crystal-palace.webp",
-          "startTime": "16:30",
-          "status": "SCHEDULED",
-          "channels": [
-            {
-              "name": "ARG: ESPN 3 HD",
-              "streamId": 165654,
-              "priority": 1,
-              "enabled": true,
-              "aliases": [
-                "ARG: ESPN 3 HD",
-                "ESPN 3 (ARG)"
-              ]
-            },
-            {
-              "name": "ESPN 3 (ARG)",
-              "streamId": 169954,
-              "priority": 2,
-              "enabled": true,
-              "aliases": [
-                "ARG: ESPN 3 HD",
-                "ESPN 3 (ARG)"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "fixture-1324218529",
-          "sport": "football",
-          "competition": "Premier League",
-          "homeTeam": "Hull City",
-          "awayTeam": "Nottingham Forest",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20130410021935_hull-city.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20130410124910_nottingham-forest.webp",
-          "startTime": "16:30",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1417436866",
-          "sport": "football",
-          "competition": "Premier League",
-          "homeTeam": "Liverpool",
-          "awayTeam": "Sunderland",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20240923180620-liverpool.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20121218101008_sunderland.webp",
-          "startTime": "16:30",
-          "status": "SCHEDULED",
-          "channels": [
-            {
-              "name": "ARG: ESPN 2 HD",
-              "streamId": 165652,
-              "priority": 1,
-              "enabled": true,
-              "aliases": [
-                "ARG: ESPN 2 HD",
-                "ESPN 2 HD (ARG)"
-              ]
-            },
-            {
-              "name": "ESPN 2 HD (ARG)",
-              "streamId": 169953,
-              "priority": 2,
-              "enabled": true,
-              "aliases": [
-                "ARG: ESPN 2 HD",
-                "ESPN 2 HD (ARG)"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "fixture-1430899821",
-          "sport": "football",
-          "competition": "Premier League",
-          "homeTeam": "Manchester City",
-          "awayTeam": "Leeds Utd",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20130207050812_leeds-united.webp",
-          "startTime": "16:30",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1936339955",
-          "sport": "football",
-          "competition": "Premier League",
-          "homeTeam": "Aston Villa",
-          "awayTeam": "Everton",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20150304024926-everton.webp",
-          "startTime": "17:15",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1403283324",
-          "sport": "football",
-          "competition": "Premier League",
-          "homeTeam": "Bournemouth",
-          "awayTeam": "Brighton",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20130704095739-bournemouth.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20130126124919_brighton.webp",
-          "startTime": "17:15",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1398304775",
-          "sport": "football",
-          "competition": "Premier League",
-          "homeTeam": "Brentford",
-          "awayTeam": "Arsenal",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20171127121055-brentford.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
-          "startTime": "17:15",
-          "status": "SCHEDULED",
-          "channels": [
-            {
-              "name": "ARG: ESPN HD",
-              "streamId": 165649,
-              "priority": 1,
-              "enabled": true,
-              "aliases": [
-                "ARG: ESPN HD",
-                "ESPN HD (ARG)"
-              ]
-            },
-            {
-              "name": "ESPN HD (ARG)",
-              "streamId": 169952,
-              "priority": 2,
-              "enabled": true,
-              "aliases": [
-                "ARG: ESPN HD",
-                "ESPN HD (ARG)"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "fixture-1413708063",
-          "sport": "football",
-          "competition": "Premier League",
-          "homeTeam": "Newcastle",
-          "awayTeam": "Manchester Utd.",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20121218100604_newcastle-united.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp",
-          "startTime": "17:15",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1365357373",
-          "sport": "football",
-          "competition": "Premier League",
-          "homeTeam": "Newcastle United",
-          "awayTeam": "Manchester United",
-          "homeLogo": "https://ole.com.ar/collections/escudos/4.png",
-          "awayLogo": "https://ole.com.ar/collections/escudos/1.png",
-          "startTime": "17:15",
+          "homeTeam": "Tottenham",
+          "awayTeam": "Fulham",
+          "homeLogo": "https://static.futbolenlatv.com/img/32/20200413194326-tottenham.webp",
+          "awayLogo": "https://static.futbolenlatv.com/img/32/20121218101246_fulham.webp",
+          "startTime": "17:00",
           "status": "SCHEDULED"
         }
       ]
