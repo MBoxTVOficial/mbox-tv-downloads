@@ -5,13 +5,13 @@
 "enabled": true,
 "name": "TV 1",
 "label": "Principal",
-"baseUrl": "https://pergaplay.uno/vivotv"
+"baseUrl": "http://invvbvsp.online:2095/"
 },
 "tv2": {
 "enabled": true,
 "name": "TV 2",
 "label": "Respaldo",
-"baseUrl": ""
+"baseUrl": "http://elotrojuego.com:2095"
 },
 "update": {
 "enabled": true,
