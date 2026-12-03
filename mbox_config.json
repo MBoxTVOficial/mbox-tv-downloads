@@ -5,13 +5,13 @@
 "enabled": true,
 "name": "TV 1",
 "label": "Principal",
-"baseUrl": "http://elotrojuego.com:2095"
+"baseUrl": "http://invvbvsp.online:2095/http:/"
 },
 "tv2": {
 "enabled": true,
 "name": "TV 2",
 "label": "Respaldo",
-"baseUrl": ""
+"baseUrl": "http://elotrojuego.com:2095"
 },
 "update": {
 "enabled": true,
