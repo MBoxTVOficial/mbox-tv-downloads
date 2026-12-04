@@ -1,6 +1,33 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "timezone": "America/Argentina/Buenos_Aires",
-  "broadcasts": []
+  "broadcasts": [
+    {
+      "fixtureId": 1716255635,
+      "channelGroups": [
+        "espn_2"
+      ],
+      "confidence": "confirmed",
+      "source": "auto",
+      "broadcaster": [
+        "Disney+ Premium",
+        "ESPN 2 Argentina"
+      ],
+      "evidenceCount": 2
+    },
+    {
+      "fixtureId": 1253222795,
+      "channelGroups": [
+        "espn_3"
+      ],
+      "confidence": "confirmed",
+      "source": "auto",
+      "broadcaster": [
+        "ESPN 3 Argentina",
+        "Disney+ Premium"
+      ],
+      "evidenceCount": 2
+    }
+  ]
 }

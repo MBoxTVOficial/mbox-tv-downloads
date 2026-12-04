@@ -1,130 +1,13 @@
 {
   "schemaVersion": 1,
   "timezone": "America/Argentina/Buenos_Aires",
-  "generatedAt": "2026-12-03T05:41:58-03:00",
+  "generatedAt": "2026-12-04T03:56:51-03:00",
   "days": {
-    "2026-12-03": {
-      "schemaVersion": 1,
-      "date": "2026-12-03",
-      "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-03T05:41:58-03:00",
-      "demo": false,
-      "sportsDataMode": "DEGRADED",
-      "sections": [
-        {
-          "id": "south_america_qualifiers",
-          "title": "Eliminatorias Sudamericanas",
-          "priority": 1,
-          "events": []
-        },
-        {
-          "id": "south_america_national_teams",
-          "title": "Selecciones Sudamericanas",
-          "priority": 2,
-          "events": []
-        },
-        {
-          "id": "uefa_qualifiers",
-          "title": "Eliminatorias UEFA",
-          "priority": 3,
-          "events": []
-        },
-        {
-          "id": "uefa_nations",
-          "title": "UEFA Nations League",
-          "priority": 4,
-          "events": []
-        },
-        {
-          "id": "argentina",
-          "title": "Fútbol - Argentina",
-          "priority": 5,
-          "events": [
-            {
-              "id": "fixture-1802577304",
-              "sport": "football",
-              "competition": "Torneo Proyección",
-              "homeTeam": "Independiente Reserva",
-              "awayTeam": "Boca Juniors Reserva",
-              "homeLogo": "https://static.futbolenlatv.com/img/32/20121219051437_independiente.webp",
-              "awayLogo": "https://static.futbolenlatv.com/img/32/20121219051310_boca-juniors.webp",
-              "startTime": "18:30",
-              "status": "SCHEDULED"
-            },
-            {
-              "id": "fixture-1188543856",
-              "sport": "football",
-              "competition": "Torneo Proyección",
-              "homeTeam": "Talleres Córdoba Reserva",
-              "awayTeam": "River Plate Reserva",
-              "homeLogo": "https://static.futbolenlatv.com/img/32/20160714102309-talleres-cordoba.webp",
-              "awayLogo": "https://static.futbolenlatv.com/img/32/20121219051705_river-plate.webp",
-              "startTime": "21:00",
-              "status": "SCHEDULED"
-            }
-          ]
-        },
-        {
-          "id": "conmebol",
-          "title": "Copas CONMEBOL",
-          "priority": 6,
-          "events": []
-        },
-        {
-          "id": "champions",
-          "title": "Champions League",
-          "priority": 7,
-          "events": []
-        },
-        {
-          "id": "spain",
-          "title": "Liga de España",
-          "priority": 8,
-          "events": []
-        },
-        {
-          "id": "england",
-          "title": "Premier League",
-          "priority": 9,
-          "events": [
-            {
-              "id": "fixture-1847245258",
-              "sport": "football",
-              "competition": "Premier League",
-              "homeTeam": "Tottenham",
-              "awayTeam": "Fulham",
-              "homeLogo": "https://static.futbolenlatv.com/img/32/20200413194326-tottenham.webp",
-              "awayLogo": "https://static.futbolenlatv.com/img/32/20121218101246_fulham.webp",
-              "startTime": "17:00",
-              "status": "SCHEDULED"
-            }
-          ]
-        },
-        {
-          "id": "france",
-          "title": "Liga de Francia",
-          "priority": 10,
-          "events": []
-        },
-        {
-          "id": "italy",
-          "title": "Serie A",
-          "priority": 11,
-          "events": []
-        },
-        {
-          "id": "international",
-          "title": "Fútbol - Internacional",
-          "priority": 12,
-          "events": []
-        }
-      ]
-    },
     "2026-12-04": {
       "schemaVersion": 1,
       "date": "2026-12-04",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-03T05:41:58-03:00",
+      "updatedAt": "2026-12-04T03:56:51-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
@@ -184,7 +67,29 @@
               "homeLogo": "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp",
               "awayLogo": "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
               "startTime": "17:00",
-              "status": "SCHEDULED"
+              "status": "SCHEDULED",
+              "channels": [
+                {
+                  "name": "ARG: ESPN 3 HD",
+                  "streamId": 165654,
+                  "priority": 1,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN 3 HD",
+                    "ESPN 3 (ARG)"
+                  ]
+                },
+                {
+                  "name": "ESPN 3 (ARG)",
+                  "streamId": 169954,
+                  "priority": 2,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN 3 HD",
+                    "ESPN 3 (ARG)"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -264,7 +169,7 @@
       "schemaVersion": 1,
       "date": "2026-12-05",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-03T05:41:58-03:00",
+      "updatedAt": "2026-12-04T03:56:51-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
@@ -553,6 +458,449 @@
               "awayTeam": "US Lecce",
               "homeLogo": "https://static.futbolenlatv.com/img/32/20240923180502-napoles.webp",
               "awayLogo": "https://static.futbolenlatv.com/img/32/20160727113448-us-lecce.webp",
+              "startTime": "16:45",
+              "status": "SCHEDULED"
+            }
+          ]
+        },
+        {
+          "id": "international",
+          "title": "Fútbol - Internacional",
+          "priority": 12,
+          "events": []
+        }
+      ]
+    },
+    "2026-12-06": {
+      "schemaVersion": 1,
+      "date": "2026-12-06",
+      "timezone": "America/Argentina/Buenos_Aires",
+      "updatedAt": "2026-12-04T03:56:51-03:00",
+      "demo": false,
+      "sportsDataMode": "DEGRADED",
+      "sections": [
+        {
+          "id": "south_america_qualifiers",
+          "title": "Eliminatorias Sudamericanas",
+          "priority": 1,
+          "events": []
+        },
+        {
+          "id": "south_america_national_teams",
+          "title": "Selecciones Sudamericanas",
+          "priority": 2,
+          "events": []
+        },
+        {
+          "id": "uefa_qualifiers",
+          "title": "Eliminatorias UEFA",
+          "priority": 3,
+          "events": []
+        },
+        {
+          "id": "uefa_nations",
+          "title": "UEFA Nations League",
+          "priority": 4,
+          "events": []
+        },
+        {
+          "id": "argentina",
+          "title": "Fútbol - Argentina",
+          "priority": 5,
+          "events": [
+            {
+              "id": "fixture-1250398610",
+              "sport": "football",
+              "competition": "Primera Nacional",
+              "homeTeam": "Arsenal de Sarandí",
+              "awayTeam": "Deportivo Armenio",
+              "homeLogo": "https://ole.com.ar/collections/escudos/2577.png",
+              "awayLogo": "https://ole.com.ar/collections/escudos/9277.png",
+              "startTime": "17:00",
+              "status": "SCHEDULED"
+            },
+            {
+              "id": "fixture-1463278958",
+              "sport": "football",
+              "competition": "Liga Profesional Argentina",
+              "homeTeam": "River",
+              "awayTeam": "Independiente",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20121219051705_river-plate.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20121219051437_independiente.webp",
+              "startTime": "19:00",
+              "status": "SCHEDULED",
+              "channels": [
+                {
+                  "name": "ARG: ESPN PREMIUM FHD",
+                  "streamId": 183616,
+                  "priority": 1,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN PREMIUM FHD",
+                    "ARG: ESPN PREMIUM HD",
+                    "ARG: ESPN PREMIUM"
+                  ]
+                },
+                {
+                  "name": "ARG: TNT SPORTS PREMIUM FHD",
+                  "streamId": 165664,
+                  "priority": 2,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: TNT SPORTS PREMIUM FHD",
+                    "ARG: TNT SPORTS PREMIUM HD",
+                    "ARG: TNT SPORTS PREMIUM HD+"
+                  ]
+                },
+                {
+                  "name": "ARG: ESPN PREMIUM HD",
+                  "streamId": 183615,
+                  "priority": 3,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN PREMIUM FHD",
+                    "ARG: ESPN PREMIUM HD",
+                    "ARG: ESPN PREMIUM"
+                  ]
+                },
+                {
+                  "name": "ARG: ESPN PREMIUM",
+                  "streamId": 183614,
+                  "priority": 4,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN PREMIUM FHD",
+                    "ARG: ESPN PREMIUM HD",
+                    "ARG: ESPN PREMIUM"
+                  ]
+                },
+                {
+                  "name": "ARG: TNT SPORTS PREMIUM HD",
+                  "streamId": 165666,
+                  "priority": 5,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: TNT SPORTS PREMIUM FHD",
+                    "ARG: TNT SPORTS PREMIUM HD",
+                    "ARG: TNT SPORTS PREMIUM HD+"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fixture-1429897143",
+              "sport": "football",
+              "competition": "Primera Nacional",
+              "homeTeam": "CA Atlanta",
+              "awayTeam": "Deportivo Madryn",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20140812072403-ca-atlanta.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20141115115835-deportivo-madryn.webp",
+              "startTime": "19:00",
+              "status": "SCHEDULED"
+            },
+            {
+              "id": "fixture-1785515543",
+              "sport": "football",
+              "competition": "Primera Nacional",
+              "homeTeam": "Tristán Suárez",
+              "awayTeam": "CA Colón",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20140815014026-tristan-suarez.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20121219051345_colón-de-santa-fe.webp",
+              "startTime": "21:00",
+              "status": "SCHEDULED"
+            },
+            {
+              "id": "fixture-1994252780",
+              "sport": "football",
+              "competition": "Liga Profesional Argentina",
+              "homeTeam": "Tristán Suárez",
+              "awayTeam": "Colón Santa Fe",
+              "homeLogo": "https://ole.com.ar/collections/escudos/9273.png",
+              "awayLogo": "https://ole.com.ar/collections/escudos/1027.png",
+              "startTime": "21:00",
+              "status": "SCHEDULED"
+            },
+            {
+              "id": "fixture-1572800793",
+              "sport": "football",
+              "competition": "Liga Profesional Argentina",
+              "homeTeam": "Rosario Central",
+              "awayTeam": "Boca",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20130804050508-rosario-central.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20121219051310_boca-juniors.webp",
+              "startTime": "22:00",
+              "status": "SCHEDULED",
+              "channels": [
+                {
+                  "name": "ARG: ESPN PREMIUM FHD",
+                  "streamId": 183616,
+                  "priority": 1,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN PREMIUM FHD",
+                    "ARG: ESPN PREMIUM HD",
+                    "ARG: ESPN PREMIUM"
+                  ]
+                },
+                {
+                  "name": "ARG: TNT SPORTS PREMIUM FHD",
+                  "streamId": 165664,
+                  "priority": 2,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: TNT SPORTS PREMIUM FHD",
+                    "ARG: TNT SPORTS PREMIUM HD",
+                    "ARG: TNT SPORTS PREMIUM HD+"
+                  ]
+                },
+                {
+                  "name": "ARG: ESPN PREMIUM HD",
+                  "streamId": 183615,
+                  "priority": 3,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN PREMIUM FHD",
+                    "ARG: ESPN PREMIUM HD",
+                    "ARG: ESPN PREMIUM"
+                  ]
+                },
+                {
+                  "name": "ARG: ESPN PREMIUM",
+                  "streamId": 183614,
+                  "priority": 4,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN PREMIUM FHD",
+                    "ARG: ESPN PREMIUM HD",
+                    "ARG: ESPN PREMIUM"
+                  ]
+                },
+                {
+                  "name": "ARG: TNT SPORTS PREMIUM HD",
+                  "streamId": 165666,
+                  "priority": 5,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: TNT SPORTS PREMIUM FHD",
+                    "ARG: TNT SPORTS PREMIUM HD",
+                    "ARG: TNT SPORTS PREMIUM HD+"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "conmebol",
+          "title": "Copas CONMEBOL",
+          "priority": 6,
+          "events": []
+        },
+        {
+          "id": "champions",
+          "title": "Champions League",
+          "priority": 7,
+          "events": []
+        },
+        {
+          "id": "spain",
+          "title": "Liga de España",
+          "priority": 8,
+          "events": [
+            {
+              "id": "fixture-1384294206",
+              "sport": "football",
+              "competition": "LaLiga",
+              "homeTeam": "Osasuna",
+              "awayTeam": "Elche",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20121218093507_osasuna.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20190417031718-elche-cf.webp",
+              "startTime": "10:00",
+              "status": "SCHEDULED",
+              "channels": [
+                {
+                  "name": "DSPORTS AR*",
+                  "streamId": 169947,
+                  "priority": 1,
+                  "enabled": true,
+                  "aliases": [
+                    "DSPORTS AR*"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fixture-1537463433",
+              "sport": "football",
+              "competition": "LaLiga",
+              "homeTeam": "Athletic Club",
+              "awayTeam": "Real Madrid",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
+              "startTime": "12:15",
+              "status": "SCHEDULED",
+              "channels": [
+                {
+                  "name": "DSPORTS AR*",
+                  "streamId": 169947,
+                  "priority": 1,
+                  "enabled": true,
+                  "aliases": [
+                    "DSPORTS AR*"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fixture-1132812404",
+              "sport": "football",
+              "competition": "LaLiga",
+              "homeTeam": "Getafe",
+              "awayTeam": "Valencia CF",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp",
+              "startTime": "14:30",
+              "status": "SCHEDULED"
+            },
+            {
+              "id": "fixture-1668590740",
+              "sport": "football",
+              "competition": "LaLiga",
+              "homeTeam": "At. Madrid",
+              "awayTeam": "Real Betis",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
+              "startTime": "17:00",
+              "status": "SCHEDULED"
+            }
+          ]
+        },
+        {
+          "id": "england",
+          "title": "Premier League",
+          "priority": 9,
+          "events": [
+            {
+              "id": "fixture-1846725771",
+              "sport": "football",
+              "competition": "Premier League",
+              "homeTeam": "Everton",
+              "awayTeam": "Fulham",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20150304024926-everton.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20121218101246_fulham.webp",
+              "startTime": "11:00",
+              "status": "SCHEDULED"
+            },
+            {
+              "id": "fixture-1229958345",
+              "sport": "football",
+              "competition": "Premier League",
+              "homeTeam": "Newcastle",
+              "awayTeam": "Sunderland",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20121218100604_newcastle-united.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20121218101008_sunderland.webp",
+              "startTime": "11:00",
+              "status": "SCHEDULED"
+            },
+            {
+              "id": "fixture-1158354717",
+              "sport": "football",
+              "competition": "Premier League",
+              "homeTeam": "Tottenham",
+              "awayTeam": "Arsenal",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20200413194326-tottenham.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp",
+              "startTime": "13:30",
+              "status": "SCHEDULED"
+            }
+          ]
+        },
+        {
+          "id": "france",
+          "title": "Liga de Francia",
+          "priority": 10,
+          "events": [
+            {
+              "id": "fixture-1938726764",
+              "sport": "football",
+              "competition": "Ligue 1",
+              "homeTeam": "Troyes",
+              "awayTeam": "O. Lyonnais",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20130117033335_esperance-sportive-troyes-aube-champagne.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20121221104814_lyon.webp",
+              "startTime": "11:00",
+              "status": "SCHEDULED"
+            },
+            {
+              "id": "fixture-1816646635",
+              "sport": "football",
+              "competition": "Ligue 1",
+              "homeTeam": "Rennes",
+              "awayTeam": "Stade Brestois",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20130117034713_stade-rennais-football-clu.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20130117033942_stade-brestois-29.webp",
+              "startTime": "13:15",
+              "status": "SCHEDULED"
+            },
+            {
+              "id": "fixture-1133442524",
+              "sport": "football",
+              "competition": "Ligue 1",
+              "homeTeam": "O. Marseille",
+              "awayTeam": "Nice",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20130117033826_olympique-de-marseille.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20130913114529-niza.webp",
+              "startTime": "16:45",
+              "status": "SCHEDULED"
+            }
+          ]
+        },
+        {
+          "id": "italy",
+          "title": "Serie A",
+          "priority": 11,
+          "events": [
+            {
+              "id": "fixture-1663316515",
+              "sport": "football",
+              "competition": "Serie A",
+              "homeTeam": "Genoa",
+              "awayTeam": "Torino",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20121219034524_génova.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20121219035257_torino.webp",
+              "startTime": "08:30",
+              "status": "SCHEDULED"
+            },
+            {
+              "id": "fixture-1128648803",
+              "sport": "football",
+              "competition": "Serie A",
+              "homeTeam": "Lazio",
+              "awayTeam": "Atalanta",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20121219035121_lazio.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20121219034958_atalanta.webp",
+              "startTime": "11:00",
+              "status": "SCHEDULED"
+            },
+            {
+              "id": "fixture-1722159882",
+              "sport": "football",
+              "competition": "Serie A",
+              "homeTeam": "Juventus",
+              "awayTeam": "Udinese",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20170117094900-juventus.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20121219035331_udinese.webp",
+              "startTime": "14:00",
+              "status": "SCHEDULED"
+            },
+            {
+              "id": "fixture-1082219219",
+              "sport": "football",
+              "competition": "Serie A",
+              "homeTeam": "AC Milan",
+              "awayTeam": "Parma",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20121219034733_milan.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20121219035146_parma.webp",
               "startTime": "16:45",
               "status": "SCHEDULED"
             }
