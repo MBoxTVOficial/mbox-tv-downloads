@@ -1,175 +1,13 @@
 {
   "schemaVersion": 1,
   "timezone": "America/Argentina/Buenos_Aires",
-  "generatedAt": "2026-12-04T20:38:49-03:00",
+  "generatedAt": "2026-12-05T05:47:26-03:00",
   "days": {
-    "2026-12-04": {
-      "schemaVersion": 1,
-      "date": "2026-12-04",
-      "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-04T20:38:49-03:00",
-      "demo": false,
-      "sportsDataMode": "DEGRADED",
-      "sections": [
-        {
-          "id": "south_america_qualifiers",
-          "title": "Eliminatorias Sudamericanas",
-          "priority": 1,
-          "events": []
-        },
-        {
-          "id": "south_america_national_teams",
-          "title": "Selecciones Sudamericanas",
-          "priority": 2,
-          "events": []
-        },
-        {
-          "id": "uefa_qualifiers",
-          "title": "Eliminatorias UEFA",
-          "priority": 3,
-          "events": []
-        },
-        {
-          "id": "uefa_nations",
-          "title": "UEFA Nations League",
-          "priority": 4,
-          "events": []
-        },
-        {
-          "id": "argentina",
-          "title": "Fútbol - Argentina",
-          "priority": 5,
-          "events": []
-        },
-        {
-          "id": "conmebol",
-          "title": "Copas CONMEBOL",
-          "priority": 6,
-          "events": []
-        },
-        {
-          "id": "champions",
-          "title": "Champions League",
-          "priority": 7,
-          "events": []
-        },
-        {
-          "id": "spain",
-          "title": "Liga de España",
-          "priority": 8,
-          "events": [
-            {
-              "id": "fixture-1253222795",
-              "sport": "football",
-              "competition": "LaLiga",
-              "homeTeam": "Alavés",
-              "awayTeam": "Espanyol",
-              "homeLogo": "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp",
-              "awayLogo": "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
-              "startTime": "17:00",
-              "status": "SCHEDULED",
-              "channels": [
-                {
-                  "name": "ARG: ESPN 3 HD",
-                  "streamId": 165654,
-                  "priority": 1,
-                  "enabled": true,
-                  "aliases": [
-                    "ARG: ESPN 3 HD",
-                    "ESPN 3 (ARG)"
-                  ]
-                },
-                {
-                  "name": "ESPN 3 (ARG)",
-                  "streamId": 169954,
-                  "priority": 2,
-                  "enabled": true,
-                  "aliases": [
-                    "ARG: ESPN 3 HD",
-                    "ESPN 3 (ARG)"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "england",
-          "title": "Premier League",
-          "priority": 9,
-          "events": []
-        },
-        {
-          "id": "france",
-          "title": "Liga de Francia",
-          "priority": 10,
-          "events": [
-            {
-              "id": "fixture-1716255635",
-              "sport": "football",
-              "competition": "Ligue 1",
-              "homeTeam": "Toulouse",
-              "awayTeam": "PSG",
-              "homeLogo": "https://static.futbolenlatv.com/img/32/20190209103159-toulouse.webp",
-              "awayLogo": "https://static.futbolenlatv.com/img/32/20131224050227-psg.webp",
-              "startTime": "16:45",
-              "status": "SCHEDULED",
-              "channels": [
-                {
-                  "name": "ARG: ESPN 2 HD",
-                  "streamId": 165652,
-                  "priority": 1,
-                  "enabled": true,
-                  "aliases": [
-                    "ARG: ESPN 2 HD",
-                    "ESPN 2 HD (ARG)"
-                  ]
-                },
-                {
-                  "name": "ESPN 2 HD (ARG)",
-                  "streamId": 169953,
-                  "priority": 2,
-                  "enabled": true,
-                  "aliases": [
-                    "ARG: ESPN 2 HD",
-                    "ESPN 2 HD (ARG)"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "italy",
-          "title": "Serie A",
-          "priority": 11,
-          "events": [
-            {
-              "id": "fixture-1616519544",
-              "sport": "football",
-              "competition": "Serie A",
-              "homeTeam": "Bologna",
-              "awayTeam": "AS Roma",
-              "homeLogo": "https://static.futbolenlatv.com/img/32/20121219035023_bologna.webp",
-              "awayLogo": "https://static.futbolenlatv.com/img/32/20190415081153-roma.webp",
-              "startTime": "16:45",
-              "status": "SCHEDULED"
-            }
-          ]
-        },
-        {
-          "id": "international",
-          "title": "Fútbol - Internacional",
-          "priority": 12,
-          "events": []
-        }
-      ]
-    },
     "2026-12-05": {
       "schemaVersion": 1,
       "date": "2026-12-05",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-04T20:38:49-03:00",
+      "updatedAt": "2026-12-05T05:47:26-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
@@ -563,7 +401,7 @@
       "schemaVersion": 1,
       "date": "2026-12-06",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-04T20:38:49-03:00",
+      "updatedAt": "2026-12-05T05:47:26-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
@@ -1033,6 +871,134 @@
               "awayTeam": "Parma",
               "homeLogo": "https://static.futbolenlatv.com/img/32/20121219034733_milan.webp",
               "awayLogo": "https://static.futbolenlatv.com/img/32/20121219035146_parma.webp",
+              "startTime": "16:45",
+              "status": "SCHEDULED"
+            }
+          ]
+        },
+        {
+          "id": "international",
+          "title": "Fútbol - Internacional",
+          "priority": 12,
+          "events": []
+        }
+      ]
+    },
+    "2026-12-07": {
+      "schemaVersion": 1,
+      "date": "2026-12-07",
+      "timezone": "America/Argentina/Buenos_Aires",
+      "updatedAt": "2026-12-05T05:47:26-03:00",
+      "demo": false,
+      "sportsDataMode": "DEGRADED",
+      "sections": [
+        {
+          "id": "south_america_qualifiers",
+          "title": "Eliminatorias Sudamericanas",
+          "priority": 1,
+          "events": []
+        },
+        {
+          "id": "south_america_national_teams",
+          "title": "Selecciones Sudamericanas",
+          "priority": 2,
+          "events": []
+        },
+        {
+          "id": "uefa_qualifiers",
+          "title": "Eliminatorias UEFA",
+          "priority": 3,
+          "events": []
+        },
+        {
+          "id": "uefa_nations",
+          "title": "UEFA Nations League",
+          "priority": 4,
+          "events": []
+        },
+        {
+          "id": "argentina",
+          "title": "Fútbol - Argentina",
+          "priority": 5,
+          "events": []
+        },
+        {
+          "id": "conmebol",
+          "title": "Copas CONMEBOL",
+          "priority": 6,
+          "events": []
+        },
+        {
+          "id": "champions",
+          "title": "Champions League",
+          "priority": 7,
+          "events": []
+        },
+        {
+          "id": "spain",
+          "title": "Liga de España",
+          "priority": 8,
+          "events": [
+            {
+              "id": "fixture-1300942025",
+              "sport": "football",
+              "competition": "LaLiga",
+              "homeTeam": "Sevilla FC",
+              "awayTeam": "Málaga",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
+              "startTime": "17:00",
+              "status": "SCHEDULED",
+              "channels": [
+                {
+                  "name": "DSPORTS AR*",
+                  "streamId": 169947,
+                  "priority": 1,
+                  "enabled": true,
+                  "aliases": [
+                    "DSPORTS AR*"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "england",
+          "title": "Premier League",
+          "priority": 9,
+          "events": []
+        },
+        {
+          "id": "france",
+          "title": "Liga de Francia",
+          "priority": 10,
+          "events": []
+        },
+        {
+          "id": "italy",
+          "title": "Serie A",
+          "priority": 11,
+          "events": [
+            {
+              "id": "fixture-1243798881",
+              "sport": "football",
+              "competition": "Serie A",
+              "homeTeam": "Venezia FC",
+              "awayTeam": "Sassuolo",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20220907172129-venezia-fc.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20130412053356_sassuolo.webp",
+              "startTime": "14:30",
+              "status": "SCHEDULED"
+            },
+            {
+              "id": "fixture-1157278149",
+              "sport": "football",
+              "competition": "Serie A",
+              "homeTeam": "Fiorentina",
+              "awayTeam": "Cagliari",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20220713172317-fiorentina.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20170205100747-cagliari.webp",
               "startTime": "16:45",
               "status": "SCHEDULED"
             }
