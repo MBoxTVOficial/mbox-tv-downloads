@@ -2,16 +2,16 @@
 "configVersion": 1,
 "updatedAt": "2026-07-05T10:35:00Z",
 "tv1": {
-  "enabled": true,
-  "name": "TV 1",
-  "label": "MBox Free",
-  "baseUrl": "https://mbox-free.afiliadomarketingb.workers.dev/"
+"enabled": true,
+"name": "TV 1",
+"label": "Principal",
+"baseUrl": "http://invvbvsp.online:2095/"
 },
 "tv2": {
 "enabled": true,
 "name": "TV 2",
 "label": "Respaldo",
-"baseUrl": "http://invvbvsp.online:2095/"
+"baseUrl": "http://elotrojuego.com:2095"
 },
 "update": {
 "enabled": true,
