@@ -1,33 +1,7 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "timezone": "America/Argentina/Buenos_Aires",
-  "updatedAt": "2026-12-06T21:58:15-03:00",
-  "matches": {
-    "fixture-1429897143": {
-      "status": "FINISHED",
-      "fixture": {
-        "competition": "Primera Nacional",
-        "homeTeam": "CA Atlanta",
-        "awayTeam": "Deportivo Madryn",
-        "startTime": "19:00"
-      },
-      "fixtureKey": [
-        "Primera Nacional",
-        "atlanta",
-        "deportivo madryn",
-        "2026-12-06T19:00:00-03:00"
-      ],
-      "observedAt": "2026-12-06T21:58:15-03:00",
-      "expiresAt": "2026-12-07T00:00:00-03:00",
-      "source": {
-        "provider": "ole-opta",
-        "matchId": "3x4m3of9h2cx3969g65rd0opg",
-        "url": "https://www.ole.com.ar/api/opta/sdapi/futbol/all-tournament-calendar"
-      },
-      "sourceUpdatedAt": "2026-12-06T21:05:12-03:00",
-      "homeScore": 1,
-      "awayScore": 1
-    }
-  }
+  "updatedAt": "2026-12-07T06:38:46-03:00",
+  "matches": {}
 }
