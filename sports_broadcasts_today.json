@@ -4,20 +4,6 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "broadcasts": [
     {
-      "fixtureId": 1463278958,
-      "channelGroups": [
-        "espn_premium",
-        "tnt_sports_premium"
-      ],
-      "confidence": "confirmed",
-      "source": "auto",
-      "broadcaster": [
-        "ESPN Premium",
-        "TNT Sports Premium"
-      ],
-      "evidenceCount": 1
-    },
-    {
       "fixtureId": 1572800793,
       "channelGroups": [
         "espn_premium",
@@ -80,6 +66,20 @@
       "broadcaster": [
         "Disney+ Premium",
         "ESPN 2 Argentina"
+      ],
+      "evidenceCount": 2
+    },
+    {
+      "fixtureId": 1463278958,
+      "channelGroups": [
+        "tnt_sports_premium",
+        "espn_premium"
+      ],
+      "confidence": "confirmed",
+      "source": "auto",
+      "broadcaster": [
+        "TNT Sports Premium",
+        "ESPN Premium"
       ],
       "evidenceCount": 2
     }

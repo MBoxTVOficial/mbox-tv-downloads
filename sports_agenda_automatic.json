@@ -3,13 +3,13 @@
   "automaticWindow": {
     "schemaVersion": 1,
     "timezone": "America/Argentina/Buenos_Aires",
-    "generatedAt": "2026-12-06T14:39:55-03:00",
+    "generatedAt": "2026-12-06T21:58:07-03:00",
     "days": {
       "2026-12-06": {
         "schemaVersion": 1,
         "date": "2026-12-06",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-06T14:39:55-03:00",
+        "updatedAt": "2026-12-06T21:58:07-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
@@ -48,78 +48,10 @@
                 "competition": "Primera Nacional",
                 "homeTeam": "Arsenal de Sarandí",
                 "awayTeam": "Deportivo Armenio",
-                "homeLogo": "https://ole.com.ar/collections/escudos/2577.png",
-                "awayLogo": "https://ole.com.ar/collections/escudos/9277.png",
+                "homeLogo": "",
+                "awayLogo": "",
                 "startTime": "17:00",
                 "status": "SCHEDULED"
-              },
-              {
-                "id": "fixture-1463278958",
-                "sport": "football",
-                "competition": "Liga Profesional Argentina",
-                "homeTeam": "River",
-                "awayTeam": "Independiente",
-                "homeLogo": "https://static.futbolenlatv.com/img/32/20121219051705_river-plate.webp",
-                "awayLogo": "https://static.futbolenlatv.com/img/32/20121219051437_independiente.webp",
-                "startTime": "19:00",
-                "status": "SCHEDULED",
-                "channels": [
-                  {
-                    "name": "ARG: ESPN PREMIUM FHD",
-                    "streamId": 183616,
-                    "priority": 1,
-                    "enabled": true,
-                    "aliases": [
-                      "ARG: ESPN PREMIUM FHD",
-                      "ARG: ESPN PREMIUM HD",
-                      "ARG: ESPN PREMIUM"
-                    ]
-                  },
-                  {
-                    "name": "ARG: TNT SPORTS PREMIUM FHD",
-                    "streamId": 165664,
-                    "priority": 2,
-                    "enabled": true,
-                    "aliases": [
-                      "ARG: TNT SPORTS PREMIUM FHD",
-                      "ARG: TNT SPORTS PREMIUM HD",
-                      "ARG: TNT SPORTS PREMIUM HD+"
-                    ]
-                  },
-                  {
-                    "name": "ARG: ESPN PREMIUM HD",
-                    "streamId": 183615,
-                    "priority": 3,
-                    "enabled": true,
-                    "aliases": [
-                      "ARG: ESPN PREMIUM FHD",
-                      "ARG: ESPN PREMIUM HD",
-                      "ARG: ESPN PREMIUM"
-                    ]
-                  },
-                  {
-                    "name": "ARG: ESPN PREMIUM",
-                    "streamId": 183614,
-                    "priority": 4,
-                    "enabled": true,
-                    "aliases": [
-                      "ARG: ESPN PREMIUM FHD",
-                      "ARG: ESPN PREMIUM HD",
-                      "ARG: ESPN PREMIUM"
-                    ]
-                  },
-                  {
-                    "name": "ARG: TNT SPORTS PREMIUM HD",
-                    "streamId": 165666,
-                    "priority": 5,
-                    "enabled": true,
-                    "aliases": [
-                      "ARG: TNT SPORTS PREMIUM FHD",
-                      "ARG: TNT SPORTS PREMIUM HD",
-                      "ARG: TNT SPORTS PREMIUM HD+"
-                    ]
-                  }
-                ]
               },
               {
                 "id": "fixture-1429897143",
@@ -131,6 +63,74 @@
                 "awayLogo": "https://static.futbolenlatv.com/img/32/20141115115835-deportivo-madryn.webp",
                 "startTime": "19:00",
                 "status": "SCHEDULED"
+              },
+              {
+                "id": "fixture-1463278958",
+                "sport": "football",
+                "competition": "Liga Profesional Argentina",
+                "homeTeam": "River Plate",
+                "awayTeam": "Independiente",
+                "homeLogo": "https://static.futbolenlatv.com/img/32/20121219051705_river-plate.webp",
+                "awayLogo": "https://static.futbolenlatv.com/img/32/20121219051437_independiente.webp",
+                "startTime": "19:00",
+                "status": "SCHEDULED",
+                "channels": [
+                  {
+                    "name": "ARG: TNT SPORTS PREMIUM FHD",
+                    "streamId": 165664,
+                    "priority": 1,
+                    "enabled": true,
+                    "aliases": [
+                      "ARG: TNT SPORTS PREMIUM FHD",
+                      "ARG: TNT SPORTS PREMIUM HD",
+                      "ARG: TNT SPORTS PREMIUM HD+"
+                    ]
+                  },
+                  {
+                    "name": "ARG: ESPN PREMIUM FHD",
+                    "streamId": 183616,
+                    "priority": 2,
+                    "enabled": true,
+                    "aliases": [
+                      "ARG: ESPN PREMIUM FHD",
+                      "ARG: ESPN PREMIUM HD",
+                      "ARG: ESPN PREMIUM"
+                    ]
+                  },
+                  {
+                    "name": "ARG: TNT SPORTS PREMIUM HD",
+                    "streamId": 165666,
+                    "priority": 3,
+                    "enabled": true,
+                    "aliases": [
+                      "ARG: TNT SPORTS PREMIUM FHD",
+                      "ARG: TNT SPORTS PREMIUM HD",
+                      "ARG: TNT SPORTS PREMIUM HD+"
+                    ]
+                  },
+                  {
+                    "name": "ARG: TNT SPORTS PREMIUM HD+",
+                    "streamId": 165665,
+                    "priority": 4,
+                    "enabled": true,
+                    "aliases": [
+                      "ARG: TNT SPORTS PREMIUM FHD",
+                      "ARG: TNT SPORTS PREMIUM HD",
+                      "ARG: TNT SPORTS PREMIUM HD+"
+                    ]
+                  },
+                  {
+                    "name": "ARG: ESPN PREMIUM HD",
+                    "streamId": 183615,
+                    "priority": 5,
+                    "enabled": true,
+                    "aliases": [
+                      "ARG: ESPN PREMIUM FHD",
+                      "ARG: ESPN PREMIUM HD",
+                      "ARG: ESPN PREMIUM"
+                    ]
+                  }
+                ]
               },
               {
                 "id": "fixture-1785515543",
@@ -149,8 +149,8 @@
                 "competition": "Liga Profesional Argentina",
                 "homeTeam": "Tristán Suárez",
                 "awayTeam": "Colón Santa Fe",
-                "homeLogo": "https://ole.com.ar/collections/escudos/9273.png",
-                "awayLogo": "https://ole.com.ar/collections/escudos/1027.png",
+                "homeLogo": "",
+                "awayLogo": "",
                 "startTime": "21:00",
                 "status": "SCHEDULED"
               },
@@ -496,7 +496,7 @@
         "schemaVersion": 1,
         "date": "2026-12-07",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-06T14:39:55-03:00",
+        "updatedAt": "2026-12-06T21:58:07-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
@@ -624,7 +624,7 @@
         "schemaVersion": 1,
         "date": "2026-12-08",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-06T14:39:55-03:00",
+        "updatedAt": "2026-12-06T21:58:07-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
