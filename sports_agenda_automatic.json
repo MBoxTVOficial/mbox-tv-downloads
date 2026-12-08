@@ -3,13 +3,13 @@
   "automaticWindow": {
     "schemaVersion": 1,
     "timezone": "America/Argentina/Buenos_Aires",
-    "generatedAt": "2026-12-07T06:38:40-03:00",
+    "generatedAt": "2026-12-07T21:19:19-03:00",
     "days": {
       "2026-12-07": {
         "schemaVersion": 1,
         "date": "2026-12-07",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-07T06:38:40-03:00",
+        "updatedAt": "2026-12-07T21:19:19-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
@@ -137,7 +137,7 @@
         "schemaVersion": 1,
         "date": "2026-12-08",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-07T06:38:40-03:00",
+        "updatedAt": "2026-12-07T21:19:19-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
@@ -266,7 +266,7 @@
         "schemaVersion": 1,
         "date": "2026-12-09",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-07T06:38:40-03:00",
+        "updatedAt": "2026-12-07T21:19:19-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
@@ -280,19 +280,7 @@
             "id": "south_america_national_teams",
             "title": "Selecciones Sudamericanas",
             "priority": 2,
-            "events": [
-              {
-                "id": "fixture-1920576844",
-                "sport": "football",
-                "competition": "Amistosos de selecciones",
-                "homeTeam": "Perú",
-                "awayTeam": "Panamá",
-                "homeLogo": "https://statics-files.tycsports.com/escudos/171.png?v=6?v=2",
-                "awayLogo": "https://statics-files.tycsports.com/escudos/627.png?v=6?v=2",
-                "startTime": "20:00",
-                "status": "SCHEDULED"
-              }
-            ]
+            "events": []
           },
           {
             "id": "uefa_qualifiers",
