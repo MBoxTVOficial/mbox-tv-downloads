@@ -1,18 +1,17 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "timezone": "America/Argentina/Buenos_Aires",
   "broadcasts": [
     {
-      "fixtureId": 1300942025,
+      "fixtureId": 1795378161,
       "channelGroups": [
-        "dsports"
+        "espn_premium"
       ],
       "confidence": "confirmed",
       "source": "auto",
       "broadcaster": [
-        "DGO",
-        "DSports"
+        "ESPN Premium"
       ],
       "evidenceCount": 2
     }

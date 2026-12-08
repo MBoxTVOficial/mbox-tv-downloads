@@ -1,141 +1,13 @@
 {
   "schemaVersion": 1,
   "timezone": "America/Argentina/Buenos_Aires",
-  "generatedAt": "2026-12-07T21:19:19-03:00",
+  "generatedAt": "2026-12-08T08:38:52-03:00",
   "days": {
-    "2026-12-07": {
-      "schemaVersion": 1,
-      "date": "2026-12-07",
-      "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-07T21:19:19-03:00",
-      "demo": false,
-      "sportsDataMode": "DEGRADED",
-      "sections": [
-        {
-          "id": "south_america_qualifiers",
-          "title": "Eliminatorias Sudamericanas",
-          "priority": 1,
-          "events": []
-        },
-        {
-          "id": "south_america_national_teams",
-          "title": "Selecciones Sudamericanas",
-          "priority": 2,
-          "events": []
-        },
-        {
-          "id": "uefa_qualifiers",
-          "title": "Eliminatorias UEFA",
-          "priority": 3,
-          "events": []
-        },
-        {
-          "id": "uefa_nations",
-          "title": "UEFA Nations League",
-          "priority": 4,
-          "events": []
-        },
-        {
-          "id": "argentina",
-          "title": "Fútbol - Argentina",
-          "priority": 5,
-          "events": []
-        },
-        {
-          "id": "conmebol",
-          "title": "Copas CONMEBOL",
-          "priority": 6,
-          "events": []
-        },
-        {
-          "id": "champions",
-          "title": "Champions League",
-          "priority": 7,
-          "events": []
-        },
-        {
-          "id": "spain",
-          "title": "Liga de España",
-          "priority": 8,
-          "events": [
-            {
-              "id": "fixture-1300942025",
-              "sport": "football",
-              "competition": "LaLiga",
-              "homeTeam": "Sevilla FC",
-              "awayTeam": "Málaga",
-              "homeLogo": "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.webp",
-              "awayLogo": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
-              "startTime": "17:00",
-              "status": "SCHEDULED",
-              "channels": [
-                {
-                  "name": "DSPORTS AR*",
-                  "streamId": 169947,
-                  "priority": 1,
-                  "enabled": true,
-                  "aliases": [
-                    "DSPORTS AR*"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "england",
-          "title": "Premier League",
-          "priority": 9,
-          "events": []
-        },
-        {
-          "id": "france",
-          "title": "Liga de Francia",
-          "priority": 10,
-          "events": []
-        },
-        {
-          "id": "italy",
-          "title": "Serie A",
-          "priority": 11,
-          "events": [
-            {
-              "id": "fixture-1243798881",
-              "sport": "football",
-              "competition": "Serie A",
-              "homeTeam": "Venezia FC",
-              "awayTeam": "Sassuolo",
-              "homeLogo": "https://static.futbolenlatv.com/img/32/20220907172129-venezia-fc.webp",
-              "awayLogo": "https://static.futbolenlatv.com/img/32/20130412053356_sassuolo.webp",
-              "startTime": "14:30",
-              "status": "SCHEDULED"
-            },
-            {
-              "id": "fixture-1157278149",
-              "sport": "football",
-              "competition": "Serie A",
-              "homeTeam": "Fiorentina",
-              "awayTeam": "Cagliari",
-              "homeLogo": "https://static.futbolenlatv.com/img/32/20220713172317-fiorentina.webp",
-              "awayLogo": "https://static.futbolenlatv.com/img/32/20170205100747-cagliari.webp",
-              "startTime": "16:45",
-              "status": "SCHEDULED"
-            }
-          ]
-        },
-        {
-          "id": "international",
-          "title": "Fútbol - Internacional",
-          "priority": 12,
-          "events": []
-        }
-      ]
-    },
     "2026-12-08": {
       "schemaVersion": 1,
       "date": "2026-12-08",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-07T21:19:19-03:00",
+      "updatedAt": "2026-12-08T08:38:52-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
@@ -264,7 +136,7 @@
       "schemaVersion": 1,
       "date": "2026-12-09",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-07T21:19:19-03:00",
+      "updatedAt": "2026-12-08T08:38:52-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
