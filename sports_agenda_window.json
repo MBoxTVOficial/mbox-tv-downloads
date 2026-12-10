@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "timezone": "America/Argentina/Buenos_Aires",
-  "generatedAt": "2026-12-10T00:56:48-03:00",
+  "generatedAt": "2026-12-10T17:35:13-03:00",
   "days": {
     "2026-12-10": {
       "schemaVersion": 1,
       "date": "2026-12-10",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-10T00:56:48-03:00",
+      "updatedAt": "2026-12-10T17:35:13-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
@@ -89,7 +89,7 @@
       "schemaVersion": 1,
       "date": "2026-12-11",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-10T00:56:48-03:00",
+      "updatedAt": "2026-12-10T17:35:13-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
@@ -229,7 +229,7 @@
       "schemaVersion": 1,
       "date": "2026-12-12",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-10T00:56:48-03:00",
+      "updatedAt": "2026-12-10T17:35:13-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
@@ -355,10 +355,32 @@
               "competition": "LaLiga",
               "homeTeam": "Levante",
               "awayTeam": "Alavés",
-              "homeLogo": "https://ole.com.ar/collections/escudos/855.png",
-              "awayLogo": "https://ole.com.ar/collections/escudos/173.png",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20121218092930_levante.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp",
               "startTime": "10:00",
-              "status": "SCHEDULED"
+              "status": "SCHEDULED",
+              "channels": [
+                {
+                  "name": "ARG: ESPN HD",
+                  "streamId": 165649,
+                  "priority": 1,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN HD",
+                    "ESPN HD (ARG)"
+                  ]
+                },
+                {
+                  "name": "ESPN HD (ARG)",
+                  "streamId": 169952,
+                  "priority": 2,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN HD",
+                    "ESPN HD (ARG)"
+                  ]
+                }
+              ]
             },
             {
               "id": "fixture-1858758201",
@@ -366,32 +388,87 @@
               "competition": "LaLiga",
               "homeTeam": "Villarreal",
               "awayTeam": "Rayo Vallecano",
-              "homeLogo": "https://ole.com.ar/collections/escudos/449.png",
-              "awayLogo": "https://ole.com.ar/collections/escudos/184.png",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20121218093727_villareal.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
               "startTime": "12:15",
-              "status": "SCHEDULED"
+              "status": "SCHEDULED",
+              "channels": [
+                {
+                  "name": "DSPORTS AR*",
+                  "streamId": 169947,
+                  "priority": 1,
+                  "enabled": true,
+                  "aliases": [
+                    "DSPORTS AR*"
+                  ]
+                }
+              ]
             },
             {
               "id": "fixture-1760167911",
               "sport": "football",
               "competition": "LaLiga",
               "homeTeam": "Málaga",
-              "awayTeam": "Barcelona",
-              "homeLogo": "https://ole.com.ar/collections/escudos/182.png",
-              "awayLogo": "https://ole.com.ar/collections/escudos/178.png",
+              "awayTeam": "FC Barcelona",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20121218093448_barcelona.webp",
               "startTime": "14:30",
-              "status": "SCHEDULED"
+              "status": "SCHEDULED",
+              "channels": [
+                {
+                  "name": "ARG: ESPN 2 HD",
+                  "streamId": 165652,
+                  "priority": 1,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN 2 HD",
+                    "ESPN 2 HD (ARG)"
+                  ]
+                },
+                {
+                  "name": "ESPN 2 HD (ARG)",
+                  "streamId": 169953,
+                  "priority": 2,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN 2 HD",
+                    "ESPN 2 HD (ARG)"
+                  ]
+                }
+              ]
             },
             {
               "id": "fixture-1390856820",
               "sport": "football",
               "competition": "LaLiga",
               "homeTeam": "Real Betis",
-              "awayTeam": "Racing de Santander",
-              "homeLogo": "https://ole.com.ar/collections/escudos/185.png",
-              "awayLogo": "https://ole.com.ar/collections/escudos/189.png",
+              "awayTeam": "Racing Santander",
+              "homeLogo": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp",
+              "awayLogo": "https://static.futbolenlatv.com/img/32/20121218095805_racing.webp",
               "startTime": "17:00",
-              "status": "SCHEDULED"
+              "status": "SCHEDULED",
+              "channels": [
+                {
+                  "name": "ARG: ESPN 2 HD",
+                  "streamId": 165652,
+                  "priority": 1,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN 2 HD",
+                    "ESPN 2 HD (ARG)"
+                  ]
+                },
+                {
+                  "name": "ESPN 2 HD (ARG)",
+                  "streamId": 169953,
+                  "priority": 2,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN 2 HD",
+                    "ESPN 2 HD (ARG)"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -442,7 +519,29 @@
               "homeLogo": "https://static.futbolenlatv.com/img/32/20160723124026-manchester-city.webp",
               "awayLogo": "https://static.futbolenlatv.com/img/32/20121218101333_chelsea.webp",
               "startTime": "14:30",
-              "status": "SCHEDULED"
+              "status": "SCHEDULED",
+              "channels": [
+                {
+                  "name": "ARG: ESPN HD",
+                  "streamId": 165649,
+                  "priority": 1,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN HD",
+                    "ESPN HD (ARG)"
+                  ]
+                },
+                {
+                  "name": "ESPN HD (ARG)",
+                  "streamId": 169952,
+                  "priority": 2,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN HD",
+                    "ESPN HD (ARG)"
+                  ]
+                }
+              ]
             }
           ]
         },
