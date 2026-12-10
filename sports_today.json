@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "timezone": "America/Argentina/Buenos_Aires",
-  "updatedAt": "2026-12-09T09:21:15-03:00",
+  "updatedAt": "2026-12-10T00:56:48-03:00",
   "demo": false,
   "sportsDataMode": "DEGRADED",
   "sections": [
@@ -52,19 +52,7 @@
       "id": "spain",
       "title": "Liga de España",
       "priority": 8,
-      "events": [
-        {
-          "id": "fixture-1478459192",
-          "sport": "football",
-          "competition": "LaLiga",
-          "homeTeam": "Rayo Vallecano",
-          "awayTeam": "Athletic Club",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp",
-          "startTime": "16:00",
-          "status": "SCHEDULED"
-        }
-      ]
+      "events": []
     },
     {
       "id": "england",
