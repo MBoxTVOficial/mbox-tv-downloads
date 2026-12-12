@@ -3,13 +3,13 @@
   "automaticWindow": {
     "schemaVersion": 1,
     "timezone": "America/Argentina/Buenos_Aires",
-    "generatedAt": "2026-12-12T00:57:19-03:00",
+    "generatedAt": "2026-12-12T17:25:27-03:00",
     "days": {
       "2026-12-12": {
         "schemaVersion": 1,
         "date": "2026-12-12",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-12T00:57:19-03:00",
+        "updatedAt": "2026-12-12T17:25:27-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
@@ -439,7 +439,7 @@
         "schemaVersion": 1,
         "date": "2026-12-13",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-12T00:57:19-03:00",
+        "updatedAt": "2026-12-12T17:25:27-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
@@ -824,7 +824,7 @@
         "schemaVersion": 1,
         "date": "2026-12-14",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-12T00:57:19-03:00",
+        "updatedAt": "2026-12-12T17:25:27-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
@@ -884,7 +884,18 @@
                 "homeLogo": "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
                 "awayLogo": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp",
                 "startTime": "17:00",
-                "status": "SCHEDULED"
+                "status": "SCHEDULED",
+                "channels": [
+                  {
+                    "name": "DSPORTS AR*",
+                    "streamId": 169947,
+                    "priority": 1,
+                    "enabled": true,
+                    "aliases": [
+                      "DSPORTS AR*"
+                    ]
+                  }
+                ]
               }
             ]
           },
