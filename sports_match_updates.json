@@ -2,6 +2,32 @@
   "schemaVersion": 1,
   "date": "2026-12-13",
   "timezone": "America/Argentina/Buenos_Aires",
-  "updatedAt": "2026-12-13T05:59:26-03:00",
-  "matches": {}
+  "updatedAt": "2026-12-13T21:45:08-03:00",
+  "matches": {
+    "fixture-1576762938": {
+      "status": "FINISHED",
+      "fixture": {
+        "competition": "Amistosos de selecciones",
+        "homeTeam": "Estados Unidos",
+        "awayTeam": "Jamaica",
+        "startTime": "17:30"
+      },
+      "fixtureKey": [
+        "Amistosos de selecciones",
+        "estados unidos",
+        "jamaica",
+        "2026-12-13T17:30:00-03:00"
+      ],
+      "observedAt": "2026-12-13T21:45:08-03:00",
+      "expiresAt": "2026-12-14T00:00:00-03:00",
+      "source": {
+        "provider": "ole-opta",
+        "matchId": "8b2r1x3hjqlwdxpekqq60gkyc",
+        "url": "https://www.ole.com.ar/api/opta/sdapi/futbol/all-tournament-calendar"
+      },
+      "sourceUpdatedAt": "2026-12-13T19:32:03-03:00",
+      "homeScore": 4,
+      "awayScore": 0
+    }
+  }
 }

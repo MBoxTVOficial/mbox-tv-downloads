@@ -3,13 +3,13 @@
   "automaticWindow": {
     "schemaVersion": 1,
     "timezone": "America/Argentina/Buenos_Aires",
-    "generatedAt": "2026-12-13T05:59:21-03:00",
+    "generatedAt": "2026-12-13T21:45:01-03:00",
     "days": {
       "2026-12-13": {
         "schemaVersion": 1,
         "date": "2026-12-13",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-13T05:59:21-03:00",
+        "updatedAt": "2026-12-13T21:45:01-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
@@ -301,8 +301,8 @@
                 "competition": "Ligue 1",
                 "homeTeam": "Lyon",
                 "awayTeam": "Marseille",
-                "homeLogo": "https://ole.com.ar/collections/escudos/143.png",
-                "awayLogo": "https://ole.com.ar/collections/escudos/144.png",
+                "homeLogo": "",
+                "awayLogo": "",
                 "startTime": "16:45",
                 "status": "SCHEDULED"
               },
@@ -394,7 +394,7 @@
         "schemaVersion": 1,
         "date": "2026-12-14",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-13T05:59:21-03:00",
+        "updatedAt": "2026-12-13T21:45:01-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
