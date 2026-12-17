@@ -83,6 +83,8 @@ def team_key(value, competition, config):
         "Bundesliga": {"bayern munchen":"fc bayern","bayern munich":"fc bayern"},
     }
     if competition in public_aliases:
+        if competition == 'UEFA Conference League' and key == norm('København'):
+            return 'kobenhavn'
         return public_aliases[competition].get(key, key)
     if competition == 'LaLiga':
         # Exact 20-22 November guide labels only. Preserve the previously
@@ -198,6 +200,14 @@ def merge_rows(official_rows, records, day, official_config, config):
     by_pair = {}
     for record in sorted(records, key=lambda row: rank[row['guideId']]):
         pair, key = pair_key(record, config), exact_key(record, config)
+        # UEFA lists Universitatea for this match. Do not alias distinct clubs
+        # or transfer FCU's badge and broadcaster evidence to Universitatea.
+        if (record['guideId'] == 'futbol-en-vivo-ar'
+                and pair == ('UEFA Conference League', 'fcu craiova 1948', 'kobenhavn')
+                and instant(record['startTime']).isoformat() == '2026-12-17T17:00:00-03:00'):
+            conflicts.append({'competition': record['competition'], 'guideId': record['guideId'],
+                              'reason': 'TEAM_IDENTITY_REVIEW'})
+            continue
         prior = official_pairs.get(pair) or by_pair.get(pair)
         if prior and instant(prior['startTime']) != instant(record['startTime']):
             conflicts.append({'competition': record['competition'], 'homeTeam': record['homeTeam'],
