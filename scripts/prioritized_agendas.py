@@ -80,11 +80,15 @@ def team_key(value, competition, config):
     public_aliases = {
         "Copa del Rey": {"castellon":"cd castellon","reddis":"reus fc reddis","arosa":"arosa sc","atletico de madrid":"at madrid","deportivo de a coruna":"deportivo","valencia":"valencia cf","cadiz":"cadiz cf","sporting de gijon":"sporting gijon","tenerife":"cd tenerife","granada":"granada cf"},
         "UEFA Conference League": {"borac banjaluka":"borac banja luka","riga":"riga fc","inter escaldes":"inter club d escaldes","inter d escaldes":"inter club d escaldes","aarhus":"agf aarhus","jablonec":"fkb jablonec","fc iberia":"fc iberia 1999","iberia":"fc iberia 1999","kaa gent":"gent","brann":"sk brann","midtjylland":"fc midtjylland","hnk hajduk split":"hajduk split","copenhagen":"kobenhavn","fc copenhague":"kobenhavn","fc twente":"twente","kairat almaty":"fc kairat","kups kuopio":"kups","monaco":"as monaco","estrella roja":"crvena zvezda","thun":"fc thun","stvv":"sint truiden vv","pafos":"pafos fc","brighton and hove":"brighton","kf egnatia":"klubi sportiv egnatia","zalgiris":"kauno zalgiris","friburgo":"freiburg"},
-        "Bundesliga": {"bayern munchen":"fc bayern","bayern munich":"fc bayern",
+        "Premier League": {"newcastle united": "newcastle", "leeds united": "leeds utd"},
+        "Bundesliga": {"sc paderborn 07": "paderborn 07", "bayern munchen":"fc bayern","bayern munich":"fc bayern",
                        "mainz":"mainz 05","colonia":"fc koln",
                        "elversberg":"sv elversberg","hamburgo sv":"hamburger sv"},
     }
     if competition in public_aliases:
+        # Keep the existing provider key used for published fixture IDs.
+        if competition == 'UEFA Conference League' and key == 'nordsjaelland':
+            return norm('Nordsjælland')
         if competition == 'UEFA Conference League' and key == norm('København'):
             return 'kobenhavn'
         return public_aliases[competition].get(key, key)
@@ -200,16 +204,28 @@ def merge_rows(official_rows, records, day, official_config, config):
     codes.update({name: value['id'] for name, value in config['agendaCompetitions'].items()})
     rank = {provider['id']: index for index, provider in enumerate(PROVIDERS)}
     by_pair = {}
-    for record in sorted(records, key=lambda row: rank[row['guideId']]):
+    # Rank only simultaneous competing identities. Agreement is a display
+    # preference, never TV evidence. guide_conflict still sees every record.
+    ordered = sorted(records, key=lambda row: rank[row['guideId']])
+    support, slots = {}, {}
+    for record in ordered:
+        key = exact_key(record, config)
+        support.setdefault(key, set()).add(record['guideId'])
+        for team in key[1:3]:
+            slots.setdefault((key[0], key[3], team), set()).add(key)
+    disputed = {key for choices in slots.values() if len(choices) > 1 for key in choices}
+    groups = {}
+    for i, item in enumerate(ordered):
+        key = exact_key(item, config)
+        if key in disputed:
+            groups.setdefault((key[0], key[3]), []).append(i)
+    for positions in groups.values():
+        candidates = sorted((ordered[i] for i in positions),
+                            key=lambda item: -len(support[exact_key(item, config)]))
+        for i, candidate in zip(positions, candidates):
+            ordered[i] = candidate
+    for record in ordered:
         pair, key = pair_key(record, config), exact_key(record, config)
-        # UEFA lists Universitatea for this match. Do not alias distinct clubs
-        # or transfer FCU's badge and broadcaster evidence to Universitatea.
-        if (record['guideId'] == 'futbol-en-vivo-ar'
-                and pair == ('UEFA Conference League', 'fcu craiova 1948', 'kobenhavn')
-                and instant(record['startTime']).isoformat() == '2026-12-17T17:00:00-03:00'):
-            conflicts.append({'competition': record['competition'], 'guideId': record['guideId'],
-                              'reason': 'TEAM_IDENTITY_REVIEW'})
-            continue
         prior = official_pairs.get(pair) or by_pair.get(pair)
         if prior and instant(prior['startTime']) != instant(record['startTime']):
             conflicts.append({'competition': record['competition'], 'homeTeam': record['homeTeam'],
@@ -225,6 +241,8 @@ def merge_rows(official_rows, records, day, official_config, config):
                       (set(pair_key(row, config)[1:]) & set(pair[1:]))]
         if collisions:
             conflicts.append({'competition': record['competition'], 'guideId': record['guideId'],
+                              'homeTeam': record['homeTeam'], 'awayTeam': record['awayTeam'],
+                              'startTime': record['startTime'],
                               'reason': 'TEAM_IDENTITY_REVIEW'})
             continue
         identity = json.dumps([record['competition'], *pair[1:], instant(record['startTime']).date().isoformat()])
@@ -417,8 +435,13 @@ def acquire_all(official_config, config, day, now, groups, mapping, official_cac
         report['windowRecords'] = records_by_day
         report['windowGuides'] = reports_by_day
         # Today's merge already includes the optional TV enrichment.
-        report['windowRows'] = {target: rows if target == day.isoformat() else merge_rows(
-            [row for row in official_rows if instant(row['startTime']).date().isoformat() == target],
-            records_by_day[target], date.fromisoformat(target), official_config, config)[0]
-            for target in records_by_day}
+        report['windowRows'] = {day.isoformat(): rows}
+        report['windowConflicts'] = {day.isoformat(): conflicts}
+        for target, listings in records_by_day.items():
+            if target != day.isoformat():
+                day_rows, issues = merge_rows(
+                    [row for row in official_rows if instant(row['startTime']).date().isoformat() == target],
+                    listings, date.fromisoformat(target), official_config, config)
+                report['windowRows'][target] = day_rows
+                report['windowConflicts'][target] = issues
     return rows, official_cache, guide_cache, records, report
