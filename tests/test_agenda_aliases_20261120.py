@@ -52,7 +52,7 @@ class AgendaAliasesNovember20Tests(unittest.TestCase):
         self.assertEqual('/competicion/liga-argentina', self.snapshot['competitionContext']['Torneo Betano'])
 
     def test_other_leagues_and_youth_are_not_enabled_by_aliases(self):
-        for label in ('Mundial Sub 17', 'FIFA Mundial Sub-17', 'Alemania - Bundesliga',
+        for label in ('Mundial Sub 17', 'FIFA Mundial Sub-17', 'Alemania - 2. Bundesliga',
                       'Chile - Primera División', 'MLS', 'Premier League Ucrania', 'Serie B Italiana'):
             with self.subTest(label=label):
                 self.assertIsNone(guides.canonical_competition(label, self.config))

@@ -291,6 +291,13 @@ def preview(rows, day, now, config, groups, mapping, identity=None, daily=None, 
     # updatedAt above always retains the real clock.
     for section in sections:
         section['events'].sort(key=generator.event_sort_key)
+    # Split after TV resolution to preserve source, identity and broadcaster rules.
+    international = buckets['international']
+    for sid, title, priority in generator.PUBLIC_ROWS:
+        matches = [event for event in international if event['competition'] == title]
+        if matches:
+            sections.append({'id': sid, 'title': title, 'priority': priority, 'events': matches})
+            international[:] = [event for event in international if event['competition'] != title]
     generator.validate_feed(feed)
     return feed, broadcasts, details, store.value
 

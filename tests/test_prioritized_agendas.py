@@ -276,6 +276,47 @@ class GuidePolicyTests(unittest.TestCase):
                 self.assertEqual('EDITORIAL_AGENDA', details[0]['sourceConfidence'])
                 self.assertNotIn('channels', events[0])
 
+    def test_argentina_only_wins_rotation_ties(self):
+        _, cache, report = bot.acquire(self.official_config, DAY, NOW, offline=True)
+        domestic = {s['id'] for s in self.official_config['sources'] if s['section'] == 'argentina'}
+        order = [s['source'] for s in report['sources']]
+        self.assertEqual(domestic, set(order[:len(domestic)]))
+        cache['sources'][order[0]] = {'attemptedAt': NOW.isoformat()}
+        _, _, report = bot.acquire(self.official_config, DAY, NOW, cache, offline=True)
+        self.assertEqual(order[0], report['sources'][-1]['source'])
+
+    def test_distinct_public_rows_and_stable_ids(self):
+        names = ['UEFA Champions League', 'UEFA Europa League', 'UEFA Conference League',
+                 'Alemania - Bundesliga', 'FA Cup', 'Copa del Rey', 'FIFA Club World Cup']
+        records = [self.records(item=listing(home=f'Club Azul {i}', competition=name, signal=''))[0]
+                   for i, name in enumerate(names)]
+        rows, conflicts = guides.merge_rows([], records, DAY, self.official_config, self.config)
+        self.assertFalse(conflicts)
+        args = (rows, DAY, NOW, self.official_config, self.groups, self.mapping)
+        kwargs = dict(guide_records=records, guide_config=self.config)
+        with patch.object(bot.generator, 'PUBLIC_ROWS', ()):
+            old = bot.preview(*args, **kwargs)[0]
+        feed = bot.preview(*args, **kwargs)[0]
+        bot.generator.validate_feed(old)
+        active = [s for s in feed['sections'] if s['events']]
+        self.assertEqual(['champions', 'europa_league', 'conference_league', 'bundesliga',
+                          'fa_cup', 'copa_del_rey', 'club_world_cup'], [s['id'] for s in active])
+        self.assertEqual([r['competition'] for r in records],
+                         [s['events'][0]['competition'] for s in active])
+        self.assertCountEqual([e for s in old['sections'] for e in s['events']],
+                              [e for s in active for e in s['events']])
+        feed['sections'][-1]['id'] = 'unknown'
+        with self.assertRaises(bot.generator.GenerationError):
+            bot.generator.validate_feed(feed)
+
+    def test_unsupported_diagnostics_survive_cache_without_requests(self):
+        _, cache, report, _ = self.acquire({'argentina_tv': [listing(competition='MLS')]})
+        self.assertEqual(1, report[0]['unsupportedFixtures'])
+        _, _, cached, network = self.acquire({}, cache=cache)
+        self.assertEqual(1, cached[0]['unsupportedFixtures'])
+        self.assertEqual('CACHE_HIT', cached[0]['state'])
+        network.assert_not_called()
+
     def test_expanded_competitions_are_informative_without_signal(self):
         for label, canonical in [["Champions League","UEFA Champions League"],["Europa League","UEFA Europa League"],["Conference League","UEFA Conference League"],["Bundesliga Alemania","Bundesliga"],["Copa FA","FA Cup"],["España - Copa del Rey","Copa del Rey"],["Mundial de Clubes","FIFA Club World Cup"]]:
             with self.subTest(competition=label):

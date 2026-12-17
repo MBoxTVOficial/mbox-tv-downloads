@@ -124,7 +124,7 @@ def parse_page(adapter, html, day):
     raise DiscoveryError('ARGENTINA_GUIDE_ADAPTER_INVALID')
 
 
-def checked_records(listings, provider, day, config, canonicalized=False):
+def checked_records(listings, provider, day, config, canonicalized=False, *, diagnostics=None):
     records, seen = [], {}
     for item in listings:
         if not isinstance(item, Listing) or not all(safe_text(value) for value in (item.home, item.away, item.competition)):
@@ -134,6 +134,8 @@ def checked_records(listings, provider, day, config, canonicalized=False):
             continue
         competition = item.competition if canonicalized and item.competition in config['competitionAliases'] else canonical_competition(item.competition, config)
         if competition is None:
+            if diagnostics is not None:
+                diagnostics['unsupportedFixtures'] += 1
             continue  # New competitions do not become enabled through a guide page.
         if competition in SELECTION_AGENDA:
             if not senior_pair(item.home, item.away):
@@ -303,9 +305,11 @@ def acquire_guides(config, day, now, pages, official_rows, official_config, grou
     if not isinstance(entries, dict):
         entries = {}
     records, report = [], []
+    resolved = False
     for provider in PROVIDERS:
         # Continue for missing fixtures or insufficient confirmation, not one request per match.
-        if records and not unresolved_targets(official_rows, records, day, official_config, config, groups, mapping):
+        if resolved or (records and not unresolved_targets(official_rows, records, day, official_config, config, groups, mapping)):
+            resolved = True
             report.append({'source': provider['id'], 'state': 'SKIP_RESOLVED', 'requests': 0, 'fixtures': 0})
             continue
         entry = entries.get(provider['id'], {})
@@ -331,8 +335,9 @@ def acquire_guides(config, day, now, pages, official_rows, official_config, grou
             try:
                 listings = parse_page(provider['adapter'], pages.fetch(provider['url']), day)
                 parsed_count = len(listings)
-                unsupported_count = sum(canonical_competition(item.competition, config) is None for item in listings)
-                selected = checked_records(listings, provider, day, config)
+                diagnostics = {'unsupportedFixtures': 0}
+                selected = checked_records(listings, provider, day, config, diagnostics=diagnostics)
+                unsupported_count = diagnostics['unsupportedFixtures']
                 state = 'OK' if selected else 'NO_SUPPORTED_FIXTURES' if listings else 'NO_MATCHES'
                 entries[provider['id']] = {'fetchedAt': instant(now.isoformat()).isoformat(), 'records': selected,
                                             'parsedFixtures': parsed_count, 'unsupportedFixtures': unsupported_count}
@@ -391,7 +396,8 @@ def acquire_all(official_config, config, day, now, groups, mapping, official_cac
     if window_days > 1:
         report['windowRecords'] = records_by_day
         report['windowGuides'] = reports_by_day
-        report['windowRows'] = {target: merge_rows(
+        # Today's merge already includes the optional TV enrichment.
+        report['windowRows'] = {target: rows if target == day.isoformat() else merge_rows(
             [row for row in official_rows if instant(row['startTime']).date().isoformat() == target],
             records_by_day[target], date.fromisoformat(target), official_config, config)[0]
             for target in records_by_day}

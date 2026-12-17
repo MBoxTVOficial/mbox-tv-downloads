@@ -491,6 +491,17 @@ def build_feed(payload, day, now=None):
     return feed, len(fixtures) - sum(len(section["events"]) for section in sections)
 
 
+# Additional public rows keep schema v1 and the existing twelve priorities.
+PUBLIC_ROWS = (
+    ('europa_league', 'UEFA Europa League', 13),
+    ('conference_league', 'UEFA Conference League', 14),
+    ('bundesliga', 'Bundesliga', 15),
+    ('fa_cup', 'FA Cup', 16),
+    ('copa_del_rey', 'Copa del Rey', 17),
+    ('club_world_cup', 'FIFA Club World Cup', 18),
+)
+
+
 def validate_feed(feed):
     if isinstance(feed, dict) and "sportsDataMode" in feed:
         if feed["sportsDataMode"] not in ("NORMAL", "DEGRADED"):
@@ -514,6 +525,9 @@ def validate_feed(feed):
     # Generation always emits the current sections; reading a legacy cache keeps realtime intact.
     expected_sections = tuple((sid, title, priority) for sid, title, priority, _ in SECTIONS)
     if isinstance(sections, list):
+        if len(sections) > len(expected_sections):
+            expected_sections += tuple(row for row in PUBLIC_ROWS if any(
+                isinstance(section, dict) and section.get('id') == row[0] for section in sections))
         for legacy_sections in (LEGACY_SECTIONS, PREVIOUS_COMPETITION_SECTIONS):
             if len(sections) == len(legacy_sections):
                 expected_sections = legacy_sections
