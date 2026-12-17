@@ -320,25 +320,28 @@ def acquire_guides(config, day, now, pages, official_rows, official_config, grou
         before = pages.budget.requests
         reason = None
         parsed_count = entry.get('parsedFixtures', 0)
+        unsupported_count = entry.get('unsupportedFixtures', 0)
         if fresh:
             selected, state = cached, 'CACHE_HIT'
         elif offline:
             selected, state = cached, 'CACHE_STALE' if cached else 'OFFLINE_MISS'
-        elif pages.budget.requests >= pages.budget.maximum:
+        elif pages.budget.requests >= pages.budget.maximum and provider['url'] not in pages.pages:
             selected, state = cached, 'DEFERRED_BUDGET'
         else:
             try:
                 listings = parse_page(provider['adapter'], pages.fetch(provider['url']), day)
                 parsed_count = len(listings)
+                unsupported_count = sum(canonical_competition(item.competition, config) is None for item in listings)
                 selected = checked_records(listings, provider, day, config)
                 state = 'OK' if selected else 'NO_SUPPORTED_FIXTURES' if listings else 'NO_MATCHES'
                 entries[provider['id']] = {'fetchedAt': instant(now.isoformat()).isoformat(), 'records': selected,
-                                            'parsedFixtures': parsed_count}
+                                            'parsedFixtures': parsed_count, 'unsupportedFixtures': unsupported_count}
             except (DiscoveryError, KeyError, ValueError, TypeError, OSError, TimeoutError, UnicodeError) as error:
                 selected, state, reason = cached, 'ERROR_USING_CACHE' if cached else 'ERROR', type(error).__name__
         records.extend(selected)
         report.append({'source': provider['id'], 'state': state, 'requests': pages.budget.requests - before,
-                       'fixtures': len(selected), 'parsedFixtures': parsed_count, **({'reason': reason} if reason else {})})
+                       'fixtures': len(selected), 'parsedFixtures': parsed_count,
+                       'unsupportedFixtures': unsupported_count, **({'reason': reason} if reason else {})})
     return records, {'schemaVersion': 1, 'date': day.isoformat(), 'configHash': fingerprint, 'sources': entries}, report
 
 

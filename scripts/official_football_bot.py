@@ -160,7 +160,10 @@ def acquire(config, day, now, cache=None, transport=None, offline=False, budget=
         raise ValueError('Official and guide sources must share the six-request ceiling')
     pages, rows, reports = PublicPages(budget), [], []
     # Unvisited/deferred sources get priority next invocation; no starvation by Primera.
-    ordered = sorted(config['sources'], key=lambda s: entries.get(s['id'], {}).get('attemptedAt', ''))
+    ordered = sorted(config['sources'], key=lambda s: (
+        entries.get(s['id'], {}).get('attemptedAt', ''),
+        0 if s['section'] == 'argentina' else 1,
+        -s['requestCeiling']))
     for source in ordered:
         entry = entries.get(source['id'], {})
         cached, fresh = [], False
