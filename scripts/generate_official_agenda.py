@@ -68,10 +68,13 @@ def _publish(values):
 
 
 def _valid_empty(report):
-    # A failed/deferred fetch does not prove that the date has no fixtures.
-    return any(item.get('state') in {'OK', 'NO_MATCHES', 'CACHE_HIT'} and
-               item.get('fixturesToday', item.get('fixtures', 0)) == 0
-               for item in report.get('sources', []) + report.get('guides', []))
+    # Partial coverage and filtered listings cannot establish an empty date.
+    items = report.get('sources', []) + report.get('guides', [])
+    return bool(items) and all(
+        item.get('state') in {'OK', 'NO_MATCHES', 'CACHE_HIT'}
+        and item.get('fixturesToday', item.get('fixtures')) == 0
+        and item.get('parsedFixtures', 0) == 0
+        for item in items)
 
 
 def _automatic_fallback(feed, identity, daily, groups, *, reset_channels=False):
