@@ -80,7 +80,9 @@ def team_key(value, competition, config):
     public_aliases = {
         "Copa del Rey": {"castellon":"cd castellon","reddis":"reus fc reddis","arosa":"arosa sc","atletico de madrid":"at madrid","deportivo de a coruna":"deportivo","valencia":"valencia cf","cadiz":"cadiz cf","sporting de gijon":"sporting gijon","tenerife":"cd tenerife","granada":"granada cf"},
         "UEFA Conference League": {"borac banjaluka":"borac banja luka","riga":"riga fc","inter escaldes":"inter club d escaldes","inter d escaldes":"inter club d escaldes","aarhus":"agf aarhus","jablonec":"fkb jablonec","fc iberia":"fc iberia 1999","iberia":"fc iberia 1999","kaa gent":"gent","brann":"sk brann","midtjylland":"fc midtjylland","hnk hajduk split":"hajduk split","copenhagen":"kobenhavn","fc copenhague":"kobenhavn","fc twente":"twente","kairat almaty":"fc kairat","kups kuopio":"kups","monaco":"as monaco","estrella roja":"crvena zvezda","thun":"fc thun","stvv":"sint truiden vv","pafos":"pafos fc","brighton and hove":"brighton","kf egnatia":"klubi sportiv egnatia","zalgiris":"kauno zalgiris","friburgo":"freiburg"},
-        "Bundesliga": {"bayern munchen":"fc bayern","bayern munich":"fc bayern"},
+        "Bundesliga": {"bayern munchen":"fc bayern","bayern munich":"fc bayern",
+                       "mainz":"mainz 05","colonia":"fc koln",
+                       "elversberg":"sv elversberg","hamburgo sv":"hamburger sv"},
     }
     if competition in public_aliases:
         if competition == 'UEFA Conference League' and key == norm('København'):
