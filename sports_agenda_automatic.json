@@ -3,13 +3,13 @@
   "automaticWindow": {
     "schemaVersion": 1,
     "timezone": "America/Argentina/Buenos_Aires",
-    "generatedAt": "2026-12-17T06:16:55-03:00",
+    "generatedAt": "2026-12-17T14:03:38-03:00",
     "days": {
       "2026-12-17": {
         "schemaVersion": 1,
         "date": "2026-12-17",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-17T06:16:55-03:00",
+        "updatedAt": "2026-12-17T14:03:38-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
@@ -369,7 +369,7 @@
         "schemaVersion": 1,
         "date": "2026-12-18",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-17T06:16:55-03:00",
+        "updatedAt": "2026-12-17T14:03:38-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
@@ -482,29 +482,7 @@
                 "homeLogo": "https://static.futbolenlatv.com/img/32/20121218101641_bayern-munich.webp",
                 "awayLogo": "https://static.futbolenlatv.com/img/32/20121218102210_werder-bremen.webp",
                 "startTime": "16:30",
-                "status": "SCHEDULED",
-                "channels": [
-                  {
-                    "name": "ARG: ESPN 2 HD",
-                    "streamId": 165652,
-                    "priority": 1,
-                    "enabled": true,
-                    "aliases": [
-                      "ARG: ESPN 2 HD",
-                      "ESPN 2 HD (ARG)"
-                    ]
-                  },
-                  {
-                    "name": "ESPN 2 HD (ARG)",
-                    "streamId": 169953,
-                    "priority": 2,
-                    "enabled": true,
-                    "aliases": [
-                      "ARG: ESPN 2 HD",
-                      "ESPN 2 HD (ARG)"
-                    ]
-                  }
-                ]
+                "status": "SCHEDULED"
               }
             ]
           }
@@ -514,7 +492,7 @@
         "schemaVersion": 1,
         "date": "2026-12-19",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-17T06:16:55-03:00",
+        "updatedAt": "2026-12-17T14:03:38-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
@@ -603,10 +581,10 @@
                 "id": "fixture-1652138361",
                 "sport": "football",
                 "competition": "LaLiga",
-                "homeTeam": "Valencia",
+                "homeTeam": "Valencia CF",
                 "awayTeam": "Espanyol",
-                "homeLogo": "https://statics-files.tycsports.com/escudos/42.png?v=6?v=2",
-                "awayLogo": "https://statics-files.tycsports.com/escudos/34.png?v=6?v=2",
+                "homeLogo": "https://static.futbolenlatv.com/img/32/20151004120005-valencia.webp",
+                "awayLogo": "https://static.futbolenlatv.com/img/32/20121218093321_espanol.webp",
                 "startTime": "12:15",
                 "status": "SCHEDULED"
               },
@@ -638,8 +616,8 @@
                 "competition": "LaLiga",
                 "homeTeam": "Barcelona",
                 "awayTeam": "Real Sociedad",
-                "homeLogo": "https://statics-files.tycsports.com/escudos/31.png?v=6?v=2",
-                "awayLogo": "https://statics-files.tycsports.com/escudos/40.png?v=6?v=2",
+                "homeLogo": "https://ole.com.ar/collections/escudos/178.png",
+                "awayLogo": "https://ole.com.ar/collections/escudos/188.png",
                 "startTime": "17:00",
                 "status": "SCHEDULED"
               }
@@ -659,7 +637,29 @@
                 "homeLogo": "https://static.futbolenlatv.com/img/32/20171127121055-brentford.webp",
                 "awayLogo": "https://static.futbolenlatv.com/img/32/20121218100604_newcastle-united.webp",
                 "startTime": "09:30",
-                "status": "SCHEDULED"
+                "status": "SCHEDULED",
+                "channels": [
+                  {
+                    "name": "ARG: ESPN HD",
+                    "streamId": 165649,
+                    "priority": 1,
+                    "enabled": true,
+                    "aliases": [
+                      "ARG: ESPN HD",
+                      "ESPN HD (ARG)"
+                    ]
+                  },
+                  {
+                    "name": "ESPN HD (ARG)",
+                    "streamId": 169952,
+                    "priority": 2,
+                    "enabled": true,
+                    "aliases": [
+                      "ARG: ESPN HD",
+                      "ESPN HD (ARG)"
+                    ]
+                  }
+                ]
               },
               {
                 "id": "fixture-1030639294",
