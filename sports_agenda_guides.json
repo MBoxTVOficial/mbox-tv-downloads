@@ -3,53 +3,245 @@
   "territory": "Argentina",
   "cacheHours": 2,
   "providers": [
-    {"id": "futbol-en-vivo-ar", "url": "https://www.futbolenvivoargentina.com/", "owner": "football-on-tv", "adapter": "argentina_tv"},
-    {"id": "ole-agenda", "url": "https://www.ole.com.ar/agenda-deportiva", "owner": "ole-tyc-conservative", "adapter": "ole"},
-    {"id": "tyc-agenda", "url": "https://www.tycsports.com/agenda-deportiva-hoy.html", "owner": "ole-tyc-conservative", "adapter": "tyc"}
+    {
+      "id": "futbol-en-vivo-ar",
+      "url": "https://www.futbolenvivoargentina.com/",
+      "owner": "football-on-tv",
+      "adapter": "argentina_tv"
+    },
+    {
+      "id": "ole-agenda",
+      "url": "https://www.ole.com.ar/agenda-deportiva",
+      "owner": "ole-tyc-conservative",
+      "adapter": "ole"
+    },
+    {
+      "id": "tyc-agenda",
+      "url": "https://www.tycsports.com/agenda-deportiva-hoy.html",
+      "owner": "ole-tyc-conservative",
+      "adapter": "tyc"
+    }
   ],
   "competitionAliases": {
-    "Liga Profesional Argentina": ["Liga Profesional", "Primera División Argentina", "Liga Argentina", "Torneo Clausura", "Liga Profesional de Fútbol", "Torneo Betano"],
-    "Torneo Proyección": ["Reserva", "Proyección", "Torneo de Reserva", "Torneo Proyección", "Torneo Proyección de Reserva"],
-    "Primera Nacional": ["Primera Nacional Argentina", "Argentina - Primera Nacional"],
-    "Copa Argentina": ["Argentina - Copa Argentina"],
-    "CONMEBOL Libertadores": ["Copa Libertadores", "Libertadores"],
-    "CONMEBOL Sudamericana": ["Copa Sudamericana", "Sudamericana"],
-    "LaLiga": ["La Liga", "LALIGA EA SPORTS", "La Liga EA Sports", "Liga de España", "Primera División España", "España - Primera División"],
-    "Premier League": ["Inglaterra - Premier League"],
-    "Serie A": ["Serie A Italia", "Serie A Italiana", "Liga Italiana"],
-    "Ligue 1": ["Liga Francesa", "Francia - Ligue 1", "Francia - Primera División"],
-    "UEFA Nations League": ["Nations League", "UEFA Nations League - Liga A", "UEFA Nations League - Liga B", "UEFA Nations League - Liga C", "UEFA Nations League - Liga D"],
-    "CONCACAF Nations League": ["Liga de Naciones CONCACAF"],
-    "Amistosos de selecciones": ["Amistoso", "Amistosos", "Amistoso Internacional", "Amistosos Internacionales", "International Friendlies"]
+    "Liga Profesional Argentina": [
+      "Liga Profesional",
+      "Primera División Argentina",
+      "Liga Argentina",
+      "Torneo Clausura",
+      "Liga Profesional de Fútbol",
+      "Torneo Betano"
+    ],
+    "Torneo Proyección": [
+      "Reserva",
+      "Proyección",
+      "Torneo de Reserva",
+      "Torneo Proyección",
+      "Torneo Proyección de Reserva"
+    ],
+    "Primera Nacional": [
+      "Primera Nacional Argentina",
+      "Argentina - Primera Nacional"
+    ],
+    "Copa Argentina": [
+      "Argentina - Copa Argentina"
+    ],
+    "CONMEBOL Libertadores": [
+      "Copa Libertadores",
+      "Libertadores"
+    ],
+    "CONMEBOL Sudamericana": [
+      "Copa Sudamericana",
+      "Sudamericana"
+    ],
+    "LaLiga": [
+      "La Liga",
+      "LALIGA EA SPORTS",
+      "La Liga EA Sports",
+      "Liga de España",
+      "Primera División España",
+      "España - Primera División"
+    ],
+    "Premier League": [
+      "Inglaterra - Premier League"
+    ],
+    "Serie A": [
+      "Serie A Italia",
+      "Serie A Italiana",
+      "Liga Italiana"
+    ],
+    "Ligue 1": [
+      "Liga Francesa",
+      "Francia - Ligue 1",
+      "Francia - Primera División"
+    ],
+    "UEFA Nations League": [
+      "Nations League",
+      "UEFA Nations League - Liga A",
+      "UEFA Nations League - Liga B",
+      "UEFA Nations League - Liga C",
+      "UEFA Nations League - Liga D"
+    ],
+    "CONCACAF Nations League": [
+      "Liga de Naciones CONCACAF"
+    ],
+    "Amistosos de selecciones": [
+      "Amistoso",
+      "Amistosos",
+      "Amistoso Internacional",
+      "Amistosos Internacionales",
+      "International Friendlies"
+    ],
+    "UEFA Champions League": [
+      "Champions League",
+      "Liga de Campeones UEFA"
+    ],
+    "UEFA Europa League": [
+      "Europa League"
+    ],
+    "UEFA Conference League": [
+      "Conference League",
+      "UEFA Europa Conference League"
+    ],
+    "Bundesliga": [
+      "Bundesliga Alemania",
+      "Alemania - Bundesliga"
+    ],
+    "FA Cup": [
+      "Copa FA",
+      "England FA Cup"
+    ],
+    "Copa del Rey": [
+      "España - Copa del Rey"
+    ],
+    "FIFA Club World Cup": [
+      "Mundial de Clubes",
+      "Copa Mundial de Clubes FIFA"
+    ]
   },
   "agendaCompetitions": {
-    "Copa Argentina": {"id": "agenda-copa-argentina", "section": "argentina"},
-    "LaLiga": {"id": "agenda-laliga", "section": "spain"},
-    "Premier League": {"id": "agenda-premier", "section": "england"},
-    "Serie A": {"id": "agenda-serie-a-italia", "section": "italy"},
-    "Ligue 1": {"id": "agenda-ligue-1", "section": "france"},
-    "UEFA Nations League": {"id": "agenda-uefa-nations", "section": "uefa_nations"},
-    "CONCACAF Nations League": {"id": "agenda-concacaf-nations", "section": "international"},
-    "Amistosos de selecciones": {"id": "agenda-national-friendlies", "section": "international"}
+    "Copa Argentina": {
+      "id": "agenda-copa-argentina",
+      "section": "argentina"
+    },
+    "LaLiga": {
+      "id": "agenda-laliga",
+      "section": "spain"
+    },
+    "Premier League": {
+      "id": "agenda-premier",
+      "section": "england"
+    },
+    "Serie A": {
+      "id": "agenda-serie-a-italia",
+      "section": "italy"
+    },
+    "Ligue 1": {
+      "id": "agenda-ligue-1",
+      "section": "france"
+    },
+    "UEFA Nations League": {
+      "id": "agenda-uefa-nations",
+      "section": "uefa_nations"
+    },
+    "CONCACAF Nations League": {
+      "id": "agenda-concacaf-nations",
+      "section": "international"
+    },
+    "Amistosos de selecciones": {
+      "id": "agenda-national-friendlies",
+      "section": "international"
+    },
+    "UEFA Champions League": {
+      "id": "agenda-champions",
+      "section": "champions"
+    },
+    "UEFA Europa League": {
+      "id": "agenda-europa-league",
+      "section": "international"
+    },
+    "UEFA Conference League": {
+      "id": "agenda-conference-league",
+      "section": "international"
+    },
+    "Bundesliga": {
+      "id": "agenda-bundesliga",
+      "section": "international"
+    },
+    "FA Cup": {
+      "id": "agenda-fa-cup",
+      "section": "international"
+    },
+    "Copa del Rey": {
+      "id": "agenda-copa-del-rey",
+      "section": "international"
+    },
+    "FIFA Club World Cup": {
+      "id": "agenda-club-world-cup",
+      "section": "international"
+    }
   },
   "argentinaTeamAliases": {
-    "Boca Juniors": ["Boca"],
-    "River Plate": ["River"],
-    "Argentinos Juniors": ["Argentinos"],
-    "Atlanta": ["CA Atlanta"],
-    "Newells Old Boys": ["Newell’s", "Newell's", "Newell s", "Newells", "Newell's Old Boys"],
-    "Gimnasia Mendoza": ["Gimnasia (Mza.)", "Gimnasia M.", "Gimnasia y Esgrima de Mendoza"],
-    "Estudiantes Río Cuarto": ["Estudiantes (Río Cuarto)", "Estudiantes de Río Cuarto", "Estudiantes RC"],
-    "Estudiantes Caseros": ["Estudiantes BA"],
-    "Colón": ["CA Colón", "Colón Santa Fe"],
-    "Midland": ["Ferrocarril Midland"],
-    "Huracán": ["CA Huracán"],
-    "Vélez": ["Vélez Sarsfield"]
+    "Boca Juniors": [
+      "Boca"
+    ],
+    "River Plate": [
+      "River"
+    ],
+    "Argentinos Juniors": [
+      "Argentinos"
+    ],
+    "Atlanta": [
+      "CA Atlanta"
+    ],
+    "Newells Old Boys": [
+      "Newell’s",
+      "Newell's",
+      "Newell s",
+      "Newells",
+      "Newell's Old Boys"
+    ],
+    "Gimnasia Mendoza": [
+      "Gimnasia (Mza.)",
+      "Gimnasia M.",
+      "Gimnasia y Esgrima de Mendoza"
+    ],
+    "Estudiantes Río Cuarto": [
+      "Estudiantes (Río Cuarto)",
+      "Estudiantes de Río Cuarto",
+      "Estudiantes RC"
+    ],
+    "Estudiantes Caseros": [
+      "Estudiantes BA"
+    ],
+    "Colón": [
+      "CA Colón",
+      "Colón Santa Fe"
+    ],
+    "Midland": [
+      "Ferrocarril Midland"
+    ],
+    "Huracán": [
+      "CA Huracán"
+    ],
+    "Vélez": [
+      "Vélez Sarsfield"
+    ]
   },
   "reserveTeamAliases": {
-    "Gimnasia LP": ["Gimnasia", "Gimnasia La Plata"],
-    "Racing": ["Racing Avellaneda"],
-    "Talleres": ["Talleres Córdoba"]
+    "Gimnasia LP": [
+      "Gimnasia",
+      "Gimnasia La Plata"
+    ],
+    "Racing": [
+      "Racing Avellaneda"
+    ],
+    "Talleres": [
+      "Talleres Córdoba"
+    ]
   },
-  "signalAliases": {"LPF Play": ["LPF Play (plan plus)"]}
+  "signalAliases": {
+    "LPF Play": [
+      "LPF Play (plan plus)"
+    ]
+  }
 }

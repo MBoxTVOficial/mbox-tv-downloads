@@ -20,6 +20,13 @@ ARGENTINA_AGENDA = {
     'Copa Argentina': {'id': 'agenda-copa-argentina', 'section': 'argentina'},
 }
 EUROPE_AGENDA = {
+    'UEFA Champions League': {'id': 'agenda-champions', 'section': 'champions'},
+    'UEFA Europa League': {'id': 'agenda-europa-league', 'section': 'international'},
+    'UEFA Conference League': {'id': 'agenda-conference-league', 'section': 'international'},
+    'Bundesliga': {'id': 'agenda-bundesliga', 'section': 'international'},
+    'FA Cup': {'id': 'agenda-fa-cup', 'section': 'international'},
+    'Copa del Rey': {'id': 'agenda-copa-del-rey', 'section': 'international'},
+    'FIFA Club World Cup': {'id': 'agenda-club-world-cup', 'section': 'international'},
     'LaLiga': {'id': 'agenda-laliga', 'section': 'spain'},
     'Premier League': {'id': 'agenda-premier', 'section': 'england'},
     'Serie A': {'id': 'agenda-serie-a-italia', 'section': 'italy'},

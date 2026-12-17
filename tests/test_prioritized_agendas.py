@@ -152,7 +152,7 @@ class GuidePolicyTests(unittest.TestCase):
     def test_unsupported_female_competition_not_mens_fixture(self):
         self.assertEqual([], self.records(item=listing(competition='Campeonato Femenino')))
         self.assertEqual([], self.records(item=listing(competition='Champions League Femenina')))
-        self.assertIsNone(guides.canonical_competition('UEFA Champions League', self.config))
+        self.assertEqual('UEFA Champions League', guides.canonical_competition('UEFA Champions League', self.config))
 
     def copa_records(self, source_indexes=(0, 1), signals=True):
         # Sanitized rows parsed from both public guides on 14 November 2026.
@@ -272,6 +272,14 @@ class GuidePolicyTests(unittest.TestCase):
             with self.subTest(competition=source_name):
                 records = self.records(item=listing(competition=source_name, signal=''))
                 events, _, details, _ = self.feed(records)
+                self.assertEqual(canonical, events[0]['competition'])
+                self.assertEqual('EDITORIAL_AGENDA', details[0]['sourceConfidence'])
+                self.assertNotIn('channels', events[0])
+
+    def test_expanded_competitions_are_informative_without_signal(self):
+        for label, canonical in [["Champions League","UEFA Champions League"],["Europa League","UEFA Europa League"],["Conference League","UEFA Conference League"],["Bundesliga Alemania","Bundesliga"],["Copa FA","FA Cup"],["España - Copa del Rey","Copa del Rey"],["Mundial de Clubes","FIFA Club World Cup"]]:
+            with self.subTest(competition=label):
+                events, _, details, _ = self.feed(self.records(item=listing(competition=label, signal='')))
                 self.assertEqual(canonical, events[0]['competition'])
                 self.assertEqual('EDITORIAL_AGENDA', details[0]['sourceConfidence'])
                 self.assertNotIn('channels', events[0])
