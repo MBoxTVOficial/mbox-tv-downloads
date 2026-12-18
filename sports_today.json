@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "timezone": "America/Argentina/Buenos_Aires",
-  "updatedAt": "2026-12-17T22:56:25-03:00",
+  "updatedAt": "2026-12-18T06:10:14-03:00",
   "demo": false,
   "sportsDataMode": "DEGRADED",
   "sections": [
@@ -70,7 +70,30 @@
       "id": "italy",
       "title": "Serie A",
       "priority": 11,
-      "events": []
+      "events": [
+        {
+          "id": "fixture-1631945616",
+          "sport": "football",
+          "competition": "Serie A",
+          "homeTeam": "Frosinone",
+          "awayTeam": "Lazio",
+          "homeLogo": "https://static.futbolenlatv.com/img/32/20131126051712-frosinone.webp",
+          "awayLogo": "https://static.futbolenlatv.com/img/32/20121219035121_lazio.webp",
+          "startTime": "14:30",
+          "status": "SCHEDULED"
+        },
+        {
+          "id": "fixture-1030477588",
+          "sport": "football",
+          "competition": "Serie A",
+          "homeTeam": "US Lecce",
+          "awayTeam": "Inter Milan",
+          "homeLogo": "https://static.futbolenlatv.com/img/32/20160727113448-us-lecce.webp",
+          "awayLogo": "https://static.futbolenlatv.com/img/32/20210330172154-inter-milan.webp",
+          "startTime": "16:45",
+          "status": "SCHEDULED"
+        }
+      ]
     },
     {
       "id": "international",
@@ -79,279 +102,19 @@
       "events": []
     },
     {
-      "id": "conference_league",
-      "title": "UEFA Conference League",
-      "priority": 14,
+      "id": "bundesliga",
+      "title": "Bundesliga",
+      "priority": 15,
       "events": [
         {
-          "id": "fixture-1877662168",
+          "id": "fixture-1962942835",
           "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "AS Monaco",
-          "awayTeam": "Lincoln Red Imps",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20240923180846-monaco.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20160708011742-lincoln-red-imps.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1103755252",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "Ajax",
-          "awayTeam": "Getafe",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20121219035603_ajax.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1182258412",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "Atalanta",
-          "awayTeam": "Mjällby AIF",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20121219034958_atalanta.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20200619090721-mjallby-aif.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1254738962",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "Borac Banja Luka",
-          "awayTeam": "Riga FC",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20200907174104-fk-borac-banja-luka.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20200922132129-riga-fc.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1015120390",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "CSKA Sofia",
-          "awayTeam": "FC Thun",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20160702092627-cska-sofia.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20130814024333-fc-thun.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1540522105",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "Crvena Zvezda",
-          "awayTeam": "Trabzonspor",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20170825030734-zvezda-beograd.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20130410022225_trabzonspor.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1506861699",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "FC Midtjylland",
-          "awayTeam": "Hajduk Split",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20130923112629-fc-midtjylland.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20160811055226-hajduk-split.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1300809704",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "Universitatea Craiova",
-          "awayTeam": "Copenhagen",
-          "homeLogo": "https://statics-files.tycsports.com/escudos/9182.png?v=6?v=2",
-          "awayLogo": "https://statics-files.tycsports.com/escudos/1364.png?v=6?v=2",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1010654902",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "FKB Jablonec",
-          "awayTeam": "FC Iberia 1999",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20130809015755-fkjablonec.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20250704101529-fc-iberia-1999.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1595949905",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "Gent",
-          "awayTeam": "SK Brann",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20121222102850_gent.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20200529182723-sk-brann.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1692223978",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "Inter Club d'Escaldes",
-          "awayTeam": "AGF Aarhus",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20210618102955-inter-club-descaldes.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20200611221823-aarhus-gf.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1245441588",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "Kauno Žalgiris",
-          "awayTeam": "Freiburg",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20211025100120-kauno-zalgiris-fs.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20121218101924_friburgo.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1558197930",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "Lugano",
-          "awayTeam": "Sint-Truiden VV",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20240923181144-fc-lugano.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20160121122253-sint-truiden.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1973839429",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "Nordsjælland",
-          "awayTeam": "KuPS",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20220906171409-fc-nordsjaelland.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20190712061543-kups.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1076614714",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "Pafos FC",
-          "awayTeam": "Hearts",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20210731103700-pafos-fc.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20131127112311-hearts.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1299658430",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "Panathinaikos",
-          "awayTeam": "Brighton",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20140728114034-panathinaikos.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20130126124919_brighton.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED",
-          "channels": [
-            {
-              "name": "ARG: ESPN 3 HD",
-              "streamId": 165654,
-              "priority": 1,
-              "enabled": true,
-              "aliases": [
-                "ARG: ESPN 3 HD",
-                "ESPN 3 (ARG)"
-              ]
-            },
-            {
-              "name": "ESPN 3 (ARG)",
-              "streamId": 169954,
-              "priority": 2,
-              "enabled": true,
-              "aliases": [
-                "ARG: ESPN 3 HD",
-                "ESPN 3 (ARG)"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "fixture-1918386654",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "SC Braga",
-          "awayTeam": "Klubi Sportiv Egnatia",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20121220121022_sporting-braga.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20230628175513-klubi-sportiv-egnatia.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1691973121",
-          "sport": "football",
-          "competition": "UEFA Conference League",
-          "homeTeam": "Twente",
-          "awayTeam": "FC Kairat",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20121219035457_twente.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20210627111925-fc-kairat.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        }
-      ]
-    },
-    {
-      "id": "copa_del_rey",
-      "title": "Copa del Rey",
-      "priority": 17,
-      "events": [
-        {
-          "id": "fixture-1268665056",
-          "sport": "football",
-          "competition": "Copa del Rey",
-          "homeTeam": "Cádiz CF",
-          "awayTeam": "Sporting Gijón",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20121227104020_cadiz.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20121226111815_sporting-gijon.webp",
-          "startTime": "15:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1605740620",
-          "sport": "football",
-          "competition": "Copa del Rey",
-          "homeTeam": "FC Andorra",
-          "awayTeam": "CD Tenerife",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20211013183455-fc-andorra.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20121219073149_tenerife.webp",
-          "startTime": "15:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1673103717",
-          "sport": "football",
-          "competition": "Copa del Rey",
-          "homeTeam": "Granada CF",
-          "awayTeam": "Athletic Club",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20190417031704-granada-cf.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp",
-          "startTime": "17:00",
-          "status": "SCHEDULED"
-        },
-        {
-          "id": "fixture-1676843056",
-          "sport": "football",
-          "competition": "Copa del Rey",
-          "homeTeam": "Real Ávila",
-          "awayTeam": "Real Madrid",
-          "homeLogo": "https://static.futbolenlatv.com/img/32/20140517114402-real-avila.webp",
-          "awayLogo": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp",
-          "startTime": "17:00",
+          "competition": "Bundesliga",
+          "homeTeam": "FC Bayern",
+          "awayTeam": "Werder Bremen",
+          "homeLogo": "https://static.futbolenlatv.com/img/32/20121218101641_bayern-munich.webp",
+          "awayLogo": "https://static.futbolenlatv.com/img/32/20121218102210_werder-bremen.webp",
+          "startTime": "16:30",
           "status": "SCHEDULED"
         }
       ]
