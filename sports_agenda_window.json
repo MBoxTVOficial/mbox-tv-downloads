@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "timezone": "America/Argentina/Buenos_Aires",
-  "generatedAt": "2026-12-19T09:56:43-03:00",
+  "generatedAt": "2026-12-19T14:28:47-03:00",
   "days": {
     "2026-12-19": {
       "schemaVersion": 1,
       "date": "2026-12-19",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-19T09:56:43-03:00",
+      "updatedAt": "2026-12-19T14:28:47-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
@@ -210,17 +210,6 @@
               "status": "SCHEDULED"
             },
             {
-              "id": "fixture-1434834959",
-              "sport": "football",
-              "competition": "Premier League",
-              "homeTeam": "Nottingham Forest",
-              "awayTeam": "Everton",
-              "homeLogo": "https://statics-files.tycsports.com/escudos/3295.png?v=6?v=2",
-              "awayLogo": "https://statics-files.tycsports.com/escudos/564.png?v=6?v=2",
-              "startTime": "12:00",
-              "status": "SCHEDULED"
-            },
-            {
               "id": "fixture-1500582434",
               "sport": "football",
               "competition": "Premier League",
@@ -353,7 +342,7 @@
       "schemaVersion": 1,
       "date": "2026-12-20",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-19T09:56:43-03:00",
+      "updatedAt": "2026-12-19T14:28:47-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
@@ -698,7 +687,7 @@
       "schemaVersion": 1,
       "date": "2026-12-21",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-19T09:56:43-03:00",
+      "updatedAt": "2026-12-19T14:28:47-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
