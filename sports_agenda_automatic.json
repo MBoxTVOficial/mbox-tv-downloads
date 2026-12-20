@@ -3,13 +3,13 @@
   "automaticWindow": {
     "schemaVersion": 1,
     "timezone": "America/Argentina/Buenos_Aires",
-    "generatedAt": "2026-12-20T05:59:56-03:00",
+    "generatedAt": "2026-12-20T12:11:28-03:00",
     "days": {
       "2026-12-20": {
         "schemaVersion": 1,
         "date": "2026-12-20",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-20T05:59:56-03:00",
+        "updatedAt": "2026-12-20T12:11:28-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
@@ -183,8 +183,8 @@
                 "competition": "Premier League",
                 "homeTeam": "Venezia",
                 "awayTeam": "Monza",
-                "homeLogo": "https://ole.com.ar/collections/escudos/137.png",
-                "awayLogo": "https://ole.com.ar/collections/escudos/742.png",
+                "homeLogo": "",
+                "awayLogo": "",
                 "startTime": "11:00",
                 "status": "SCHEDULED"
               },
@@ -354,7 +354,7 @@
         "schemaVersion": 1,
         "date": "2026-12-21",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-20T05:59:56-03:00",
+        "updatedAt": "2026-12-20T12:11:28-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
