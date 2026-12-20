@@ -1,33 +1,7 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "timezone": "America/Argentina/Buenos_Aires",
-  "updatedAt": "2026-12-19T22:40:50-03:00",
-  "matches": {
-    "fixture-1211970591": {
-      "status": "FINISHED",
-      "fixture": {
-        "competition": "Primera Nacional",
-        "homeTeam": "Deportivo Madryn",
-        "awayTeam": "CA Colón",
-        "startTime": "17:30"
-      },
-      "fixtureKey": [
-        "Primera Nacional",
-        "deportivo madryn",
-        "colon",
-        "2026-12-19T17:30:00-03:00"
-      ],
-      "observedAt": "2026-12-19T22:40:50-03:00",
-      "expiresAt": "2026-12-20T00:00:00-03:00",
-      "source": {
-        "provider": "ole-opta",
-        "matchId": "d6y6xbcytgij3y4fwhpslw1sk",
-        "url": "https://www.ole.com.ar/api/opta/sdapi/futbol/all-tournament-calendar"
-      },
-      "sourceUpdatedAt": "2026-12-19T20:06:36-03:00",
-      "homeScore": 3,
-      "awayScore": 2
-    }
-  }
+  "updatedAt": "2026-12-20T06:00:01-03:00",
+  "matches": {}
 }
