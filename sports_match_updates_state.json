@@ -15,13 +15,13 @@
       "settled": {}
     },
     "informative": {
-      "cycles": 1,
-      "lastAttemptAt": "2026-12-19T18:53:28-03:00",
-      "slot": 9,
+      "cycles": 2,
+      "lastAttemptAt": "2026-12-19T22:40:50-03:00",
+      "slot": 11,
       "requests": {
-        "ole-opta": 1,
-        "canchallena": 1,
-        "tyc-results": 1
+        "ole-opta": 2,
+        "canchallena": 2,
+        "tyc-results": 2
       },
       "settled": {}
     }
