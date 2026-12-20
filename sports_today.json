@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "date": "2026-12-20",
   "timezone": "America/Argentina/Buenos_Aires",
-  "updatedAt": "2026-12-20T12:11:28-03:00",
+  "updatedAt": "2026-12-20T17:28:14-03:00",
   "demo": false,
   "sportsDataMode": "DEGRADED",
   "sections": [
@@ -187,8 +187,8 @@
           "competition": "Premier League",
           "homeTeam": "Arsenal",
           "awayTeam": "Manchester United",
-          "homeLogo": "https://ole.com.ar/collections/escudos/3.png",
-          "awayLogo": "https://ole.com.ar/collections/escudos/1.png",
+          "homeLogo": "https://statics-files.tycsports.com/escudos/558.png?v=6?v=2",
+          "awayLogo": "https://statics-files.tycsports.com/escudos/568.png?v=6?v=2",
           "startTime": "13:30",
           "status": "SCHEDULED"
         },
@@ -198,8 +198,8 @@
           "competition": "Premier League",
           "homeTeam": "Union Berlin",
           "awayTeam": "Hoffenheim",
-          "homeLogo": "https://ole.com.ar/collections/escudos/816.png",
-          "awayLogo": "https://ole.com.ar/collections/escudos/1902.png",
+          "homeLogo": "",
+          "awayLogo": "",
           "startTime": "13:30",
           "status": "SCHEDULED"
         },
@@ -209,8 +209,8 @@
           "competition": "Premier League",
           "homeTeam": "Schalke 04",
           "awayTeam": "Borussia M'gladbach",
-          "homeLogo": "https://ole.com.ar/collections/escudos/167.png",
-          "awayLogo": "https://ole.com.ar/collections/escudos/683.png",
+          "homeLogo": "",
+          "awayLogo": "",
           "startTime": "15:30",
           "status": "SCHEDULED"
         },
@@ -220,8 +220,8 @@
           "competition": "Premier League",
           "homeTeam": "Atalanta",
           "awayTeam": "Napoli",
-          "homeLogo": "https://ole.com.ar/collections/escudos/456.png",
-          "awayLogo": "https://ole.com.ar/collections/escudos/459.png",
+          "homeLogo": "",
+          "awayLogo": "",
           "startTime": "16:45",
           "status": "SCHEDULED"
         }
