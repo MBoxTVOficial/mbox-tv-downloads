@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "date": "2026-12-21",
   "timezone": "America/Argentina/Buenos_Aires",
-  "updatedAt": "2026-12-21T13:38:48-03:00",
+  "updatedAt": "2026-12-21T20:27:39-03:00",
   "demo": false,
   "sportsDataMode": "DEGRADED",
   "sections": [
@@ -91,7 +91,29 @@
           "homeLogo": "https://static.futbolenlatv.com/img/32/20121218101333_chelsea.webp",
           "awayLogo": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp",
           "startTime": "17:00",
-          "status": "SCHEDULED"
+          "status": "SCHEDULED",
+          "channels": [
+            {
+              "name": "ARG: ESPN HD",
+              "streamId": 165649,
+              "priority": 1,
+              "enabled": true,
+              "aliases": [
+                "ARG: ESPN HD",
+                "ESPN HD (ARG)"
+              ]
+            },
+            {
+              "name": "ESPN HD (ARG)",
+              "streamId": 169952,
+              "priority": 2,
+              "enabled": true,
+              "aliases": [
+                "ARG: ESPN HD",
+                "ESPN HD (ARG)"
+              ]
+            }
+          ]
         }
       ]
     },
