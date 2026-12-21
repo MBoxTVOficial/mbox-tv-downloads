@@ -1,23 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "timezone": "America/Argentina/Buenos_Aires",
   "broadcasts": [
     {
-      "fixtureId": 1208218121,
-      "channelGroups": [
-        "dsports"
-      ],
-      "confidence": "confirmed",
-      "source": "auto",
-      "broadcaster": [
-        "DGO",
-        "DSports"
-      ],
-      "evidenceCount": 2
-    },
-    {
-      "fixtureId": 1944064129,
+      "fixtureId": 1560261144,
       "channelGroups": [
         "dsports"
       ],
