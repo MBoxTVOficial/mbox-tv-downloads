@@ -118,6 +118,37 @@ class GenerateOfficialAgendaTests(unittest.TestCase):
         self.assertEqual([], agenda._events(feed))
         self.assertEqual(DAY.isoformat(), feed['date'])
 
+    def partial_report(self):
+        sources = json.loads((ROOT / 'sports_official_sources.json').read_text())['sources']
+        providers = json.loads((ROOT / 'sports_agenda_guides.json').read_text())['providers']
+        return dict(publicRequests=6, sportsApiRequests=0,
+                    sources=[dict(source=x['id'], state='DEFERRED_BUDGET' if i else 'OK', fixturesToday=0)
+                             for i, x in enumerate(sources)],
+                    guides=[dict(source=x['id'], state='NO_MATCHES' if i else 'NO_SUPPORTED_FIXTURES',
+                                 fixtures=0, parsedFixtures=int(not i), unsupportedFixtures=int(not i))
+                            for i, x in enumerate(providers)])
+
+    def test_all_guides_account_for_every_listing(self):
+        feed, report, changed = self.generate([], self.partial_report())
+        self.assertTrue(changed)
+        self.assertIn('NO_SUPPORTED_FIXTURES_PARTIAL', report['warnings'])
+        self.assertEqual(str(DAY), feed['date'])
+        self.assertEqual([], agenda._events(feed))
+
+    def test_missing_or_uncertain_evidence_stays_blocked(self):
+        for group, changes in [('guides', dict(state='ERROR')), ('guides', dict(unsupportedFixtures=0)),
+                               ('guides', dict(state='CACHE_STALE')), ('sources', dict(state='DEFERRED_BUDGET')),
+                               ('sources', dict(fixturesToday=1)), ('sources', dict(state='REVIEW'))]:
+            r = self.partial_report()
+            r[group][0].update(changes)
+            self.assertEqual('NO_VALID_SOURCE', self.generate([], r)[1]['reason'])
+
+    def test_partial_never_clears_existing_day(self):
+        self.generate()
+        before = self.bytes()
+        self.assertEqual('EMPTY_AGENDA', self.generate([], self.partial_report())[1]['reason'])
+        self.assertEqual(before, self.bytes())
+
     def test_current_cache_can_prove_empty_date(self):
         feed, _, changed = self.generate([], {'publicRequests': 0, 'sportsApiRequests': 0,
             'sources': [{'state': 'CACHE_HIT', 'fixturesToday': 0}], 'guides': []})

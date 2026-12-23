@@ -67,6 +67,27 @@ def _publish(values):
     return {path for path in changed}
 
 
+def _no_supported_fixtures(report, config, guides):
+    """A partial schedule can have zero supported events without proving an idle day."""
+    sources, checks = report.get('sources', []), report.get('guides', [])
+    for actual, expected in ((sources, config['sources']), (checks, guides['providers'])):
+        if not expected or len(actual) != len(expected) or \
+                {item.get('source') for item in actual} != {item['id'] for item in expected}:
+            return False
+    if not any(item.get('state') in ('OK', 'CACHE_HIT') for item in sources):
+        return False
+    for item in sources:
+        if item.get('state') not in ('OK', 'CACHE_HIT', 'DEFERRED_BUDGET') or item.get('fixturesToday') != 0:
+            return False
+    for item in checks:
+        parsed = item.get('parsedFixtures')
+        if (item.get('fixtures') != 0 or type(parsed) is not int or parsed < 0
+                or item.get('unsupportedFixtures') != parsed
+                or item.get('state') not in ('CACHE_HIT', 'NO_SUPPORTED_FIXTURES' if parsed else 'NO_MATCHES')):
+            return False
+    return not report.get('conflicts')
+
+
 def _valid_empty(report):
     # Partial coverage and filtered listings cannot establish an empty date.
     items = report.get('sources', []) + report.get('guides', [])
@@ -297,7 +318,9 @@ def generate_official_agenda(root, output, day, now, *, transport=None, offline=
             if baseline and old:
                 return keep('EMPTY_AGENDA')
             if not _valid_empty(report):
-                return keep('NO_VALID_SOURCE')
+                if not _no_supported_fixtures(report, config, guides):
+                    return keep('NO_VALID_SOURCE')
+                report['warnings'].append('NO_SUPPORTED_FIXTURES_PARTIAL')
         if baseline:
             identifiers = {event['id'] for event in incoming}
             if any(event.get('channels') and event['id'] not in identifiers for event in old):
