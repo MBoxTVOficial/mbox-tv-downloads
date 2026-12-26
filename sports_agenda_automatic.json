@@ -3,13 +3,13 @@
   "automaticWindow": {
     "schemaVersion": 1,
     "timezone": "America/Argentina/Buenos_Aires",
-    "generatedAt": "2026-12-26T06:26:44-03:00",
+    "generatedAt": "2026-12-26T13:46:03-03:00",
     "days": {
       "2026-12-26": {
         "schemaVersion": 1,
         "date": "2026-12-26",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-26T06:26:44-03:00",
+        "updatedAt": "2026-12-26T13:46:03-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
@@ -213,7 +213,7 @@
         "schemaVersion": 1,
         "date": "2026-12-27",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-26T06:26:44-03:00",
+        "updatedAt": "2026-12-26T13:46:03-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
