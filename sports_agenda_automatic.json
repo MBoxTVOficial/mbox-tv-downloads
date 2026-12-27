@@ -3,13 +3,13 @@
   "automaticWindow": {
     "schemaVersion": 1,
     "timezone": "America/Argentina/Buenos_Aires",
-    "generatedAt": "2026-12-27T11:14:17-03:00",
+    "generatedAt": "2026-12-27T16:26:26-03:00",
     "days": {
       "2026-12-27": {
         "schemaVersion": 1,
         "date": "2026-12-27",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-27T11:14:17-03:00",
+        "updatedAt": "2026-12-27T16:26:26-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
@@ -105,8 +105,8 @@
                 "competition": "Premier League",
                 "homeTeam": "Manchester United",
                 "awayTeam": "Nottingham Forest",
-                "homeLogo": "https://ole.com.ar/collections/escudos/1.png",
-                "awayLogo": "https://ole.com.ar/collections/escudos/17.png",
+                "homeLogo": "https://statics-files.tycsports.com/escudos/568.png?v=6?v=2",
+                "awayLogo": "https://statics-files.tycsports.com/escudos/3295.png?v=6?v=2",
                 "startTime": "13:30",
                 "status": "SCHEDULED"
               },
@@ -147,7 +147,7 @@
         "schemaVersion": 1,
         "date": "2026-12-29",
         "timezone": "America/Argentina/Buenos_Aires",
-        "updatedAt": "2026-12-27T11:14:17-03:00",
+        "updatedAt": "2026-12-27T16:26:26-03:00",
         "demo": false,
         "sportsDataMode": "DEGRADED",
         "sections": [
