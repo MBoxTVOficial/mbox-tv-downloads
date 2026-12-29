@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "timezone": "America/Argentina/Buenos_Aires",
-  "generatedAt": "2026-12-29T10:18:35-03:00",
+  "generatedAt": "2026-12-29T18:44:23-03:00",
   "days": {
     "2026-12-29": {
       "schemaVersion": 1,
       "date": "2026-12-29",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-29T10:18:35-03:00",
+      "updatedAt": "2026-12-29T18:44:23-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
@@ -92,8 +92,8 @@
               "competition": "Premier League",
               "homeTeam": "Tottenham Hotspur",
               "awayTeam": "Brighton and Hove Albion",
-              "homeLogo": "https://ole.com.ar/collections/escudos/6.png",
-              "awayLogo": "https://ole.com.ar/collections/escudos/36.png",
+              "homeLogo": "",
+              "awayLogo": "",
               "startTime": "16:30",
               "status": "SCHEDULED"
             },
@@ -134,7 +134,7 @@
       "schemaVersion": 1,
       "date": "2026-12-30",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-29T10:18:35-03:00",
+      "updatedAt": "2026-12-29T18:44:23-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
