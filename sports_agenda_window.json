@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "timezone": "America/Argentina/Buenos_Aires",
-  "generatedAt": "2026-12-30T09:33:41-03:00",
+  "generatedAt": "2026-12-30T17:03:23-03:00",
   "days": {
     "2026-12-30": {
       "schemaVersion": 1,
       "date": "2026-12-30",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-30T09:33:41-03:00",
+      "updatedAt": "2026-12-30T17:03:23-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
@@ -103,8 +103,8 @@
               "competition": "Premier League",
               "homeTeam": "Manchester United",
               "awayTeam": "Sunderland",
-              "homeLogo": "https://ole.com.ar/collections/escudos/1.png",
-              "awayLogo": "https://ole.com.ar/collections/escudos/56.png",
+              "homeLogo": "https://statics-files.tycsports.com/escudos/568.png?v=6?v=2",
+              "awayLogo": "https://statics-files.tycsports.com/escudos/704.png?v=6?v=2",
               "startTime": "16:30",
               "status": "SCHEDULED"
             },
@@ -167,7 +167,7 @@
       "schemaVersion": 1,
       "date": "2027-01-01",
       "timezone": "America/Argentina/Buenos_Aires",
-      "updatedAt": "2026-12-30T09:33:41-03:00",
+      "updatedAt": "2026-12-30T17:03:23-03:00",
       "demo": false,
       "sportsDataMode": "DEGRADED",
       "sections": [
@@ -233,7 +233,29 @@
               "homeLogo": "https://static.futbolenlatv.com/img/32/20130207050812_leeds-united.webp",
               "awayLogo": "https://static.futbolenlatv.com/img/32/20150304024926-everton.webp",
               "startTime": "17:00",
-              "status": "SCHEDULED"
+              "status": "SCHEDULED",
+              "channels": [
+                {
+                  "name": "ARG: ESPN HD",
+                  "streamId": 165649,
+                  "priority": 1,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN HD",
+                    "ESPN HD (ARG)"
+                  ]
+                },
+                {
+                  "name": "ESPN HD (ARG)",
+                  "streamId": 169952,
+                  "priority": 2,
+                  "enabled": true,
+                  "aliases": [
+                    "ARG: ESPN HD",
+                    "ESPN HD (ARG)"
+                  ]
+                }
+              ]
             }
           ]
         },

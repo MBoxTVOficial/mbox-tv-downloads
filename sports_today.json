@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "date": "2026-12-30",
   "timezone": "America/Argentina/Buenos_Aires",
-  "updatedAt": "2026-12-30T09:33:41-03:00",
+  "updatedAt": "2026-12-30T17:03:23-03:00",
   "demo": false,
   "sportsDataMode": "DEGRADED",
   "sections": [
@@ -98,8 +98,8 @@
           "competition": "Premier League",
           "homeTeam": "Manchester United",
           "awayTeam": "Sunderland",
-          "homeLogo": "https://ole.com.ar/collections/escudos/1.png",
-          "awayLogo": "https://ole.com.ar/collections/escudos/56.png",
+          "homeLogo": "https://statics-files.tycsports.com/escudos/568.png?v=6?v=2",
+          "awayLogo": "https://statics-files.tycsports.com/escudos/704.png?v=6?v=2",
           "startTime": "16:30",
           "status": "SCHEDULED"
         },
