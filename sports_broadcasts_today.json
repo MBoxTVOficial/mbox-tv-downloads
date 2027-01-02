@@ -1,10 +1,23 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "timezone": "America/Argentina/Buenos_Aires",
   "broadcasts": [
     {
-      "fixtureId": 1590577264,
+      "fixtureId": 1933328314,
+      "channelGroups": [
+        "dsports"
+      ],
+      "confidence": "confirmed",
+      "source": "auto",
+      "broadcaster": [
+        "DGO",
+        "DSports"
+      ],
+      "evidenceCount": 2
+    },
+    {
+      "fixtureId": 1901337568,
       "channelGroups": [
         "espn"
       ],
@@ -13,6 +26,45 @@
       "broadcaster": [
         "Disney+ Premium",
         "ESPN Argentina"
+      ],
+      "evidenceCount": 2
+    },
+    {
+      "fixtureId": 1820815698,
+      "channelGroups": [
+        "dsports"
+      ],
+      "confidence": "confirmed",
+      "source": "auto",
+      "broadcaster": [
+        "DGO",
+        "DSports"
+      ],
+      "evidenceCount": 2
+    },
+    {
+      "fixtureId": 1017035496,
+      "channelGroups": [
+        "espn"
+      ],
+      "confidence": "confirmed",
+      "source": "auto",
+      "broadcaster": [
+        "Disney+ Premium",
+        "ESPN Argentina"
+      ],
+      "evidenceCount": 2
+    },
+    {
+      "fixtureId": 1631145263,
+      "channelGroups": [
+        "espn"
+      ],
+      "confidence": "confirmed",
+      "source": "auto",
+      "broadcaster": [
+        "ESPN Argentina",
+        "Disney+ Premium"
       ],
       "evidenceCount": 2
     }
